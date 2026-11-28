@@ -1,0 +1,42 @@
+{
+  "date_label": "Saturday 28 November",
+  "stories": [
+    {
+      "label": "Shopping",
+      "headline": "Nation gives thanks, then buys more things",
+      "body": "A day after giving thanks for what they already had, Americans spent a record $13.1 billion online on Black Friday, up 11.1% on last year, according to Adobe Analytics. That beat Adobe's own forecast of $12.9 billion. Economists call this strong consumer demand. Doorsteps call it a lot of boxes.",
+      "signoff": "The returns window opens shortly.",
+      "reel_line": "Americans spent a record $13.1 billion online on Black Friday, up 11.1% on last year, Adobe says."
+    },
+    {
+      "label": "Markets",
+      "headline": "Stock market has its best week since the last one",
+      "body": "The S&P 500 rose 5.6% over Thanksgiving week to 7,297.49, its best week since April 2025. The Nasdaq gained 6.7% and the Dow closed at 50,774.94, with chip stocks leading Friday. Much of this happened while traders were officially on holiday, which raises questions about the rest of the year.",
+      "signoff": "The Fed meets on 8 December. No pressure.",
+      "reel_line": "The S&P 500 rose 5.6% over Thanksgiving week, its best week since April 2025. The Nasdaq gained 6.7%."
+    },
+    {
+      "label": "Security",
+      "headline": "Air Force cloud found to contain uninvited guests",
+      "body": "Hackers breached Cloud One, the Air Force's flagship cloud platform, Reuters reports, citing five sources. It runs payroll, aircraft maintenance and air-defence radar feeds. The breach was found last month during an upgrade. The Air Force said it does not comment on specific systems, which is also roughly what clouds say.",
+      "signoff": "Nobody has said who the guests were.",
+      "reel_line": "Reuters reports hackers breached Cloud One, the Air Force's flagship cloud platform. The culprits are unidentified."
+    },
+    {
+      "label": "Space",
+      "headline": "Moon crew meets the ship that isn't going to the Moon",
+      "headline_px": 82,
+      "body": "The four Artemis III astronauts posed with their Orion spacecraft at Kennedy Space Center. Under the current plan they will stay in low Earth orbit and practise docking with SpaceX and Blue Origin lunar landers. The landing itself may come on Artemis IV. The Moon will, however, be clearly visible.",
+      "signoff": "It has waited since 1972. It can wait.",
+      "reel_line": "The Artemis III crew met their Orion capsule. They'll practise docking with lunar landers in Earth orbit."
+    },
+    {
+      "label": "Banking",
+      "headline": "Bank closes for the holiday weekend, then for good",
+      "headline_px": 82,
+      "body": "Regulators shut United Fidelity Bank of Evansville, Indiana, the biggest US bank failure since April 2024. First Citizens takes over its deposits and its 22 branches, which reopen under the new name. The FDIC puts the cost to its insurance fund at $1.83 billion, a sum most customers would file under not ideal.",
+      "signoff": "Deposits are safe. The sign is not.",
+      "reel_line": "Regulators closed United Fidelity Bank in Indiana, the biggest US bank failure since April 2024."
+    }
+  ]
+}
