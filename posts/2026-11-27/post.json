@@ -1,0 +1,36 @@
+{
+  "date_label": "Friday 27 November",
+  "stories": [
+    {
+      "label": "Weather",
+      "headline": "A storm cancels Thanksgiving's floating rodents",
+      "body": "Nearly a million Americans lost power when a weather system picked the one day the whole East Coast was busy cooking a large bird. Macy's postponed its parade for the first time in 100 years. Giant helium cartoon characters and 60 mph winds don't mix, least of all for the cartoon characters.",
+      "signoff": "Still moving east, pleased with itself."
+    },
+    {
+      "label": "Europe",
+      "headline": "Man warns of the thing that keeps happening",
+      "body": "Zelenskyy has warned of a mass Russian strike for the second time this week, which makes it less a forecast and more a timetable. Trump asked Putin to \"pull back,\" which is roughly like asking a black hole to stop being so dense.",
+      "signoff": "The black hole has not commented."
+    },
+    {
+      "label": "Middle East",
+      "headline": "Leader tells troops the war is going in the direction wars go",
+      "headline_px": 82,
+      "body": "On Thanksgiving calls to troops, Trump said Iran's missiles could reach Europe, and that Russian and Chinese support for Tehran is nothing to worry about. Historians note that \"nothing to worry about\" is carved on a surprising number of monuments.",
+      "signoff": "Also spoke to Netanyahu. Unsurprisingly."
+    },
+    {
+      "label": "Elections",
+      "headline": "Spain to decide which way is up",
+      "body": "Spaniards vote on Sunday in a snap election, called after parliament declined to make housing affordable. Polls suggest the centre-right will win but will need the far right to reach the magic number of 176 seats. By the standards of European coalition maths, this counts as simple arithmetic.",
+      "signoff": "Polls open Sunday 29 November."
+    },
+    {
+      "label": "US politics",
+      "headline": "Man who won comfortably now asked to keep everyone happy",
+      "body": "Hakeem Jeffries is set to become Speaker. His prize is holding his party together on healthcare, Israel and Iran, which is like being handed the keys to a spaceship and discovering the steering is run by a committee.",
+      "signoff": "So long, and thanks for reading."
+    }
+  ]
+}
