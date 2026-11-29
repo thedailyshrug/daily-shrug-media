@@ -11,6 +11,8 @@ post.json:
     {"label": "WEATHER", "headline": "...", "body": "...", "signoff": "..."}
   ]
 }
+The cover leads with stories[0], so put the strongest story first.
+Optional per-story keys: headline_px (story slide), cover_headline_px (cover, default 116).
 """
 
 import html
@@ -50,22 +52,27 @@ def page(inner: str) -> str:
     return f"<!doctype html><html><head><meta charset='utf-8'><style>{BASE_CSS}</style></head><body><div class='slide' id='s'>{inner}</div></body></html>"
 
 
-def cover(date_label: str, n: int, total: int) -> str:
+def cover(date_label: str, lead: dict, n: int, total: int) -> str:
+    """Cover leads with the day's best headline (stories[0]); the brand sits in the header."""
     e = html.escape
+    more = n - 1
+    more_line = f"Plus {more} more {'story' if more == 1 else 'stories'}, shrugged." if more else "Shrugged."
     return page(f"""
 <div class="stack" style="gap:28px">
-  <div class="row" style="font-size:22px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase">
-    <span style="color:{RED}">{e(date_label)}</span><span style="color:#555">01 / {total:02d}</span></div>
+  <div class="row"><div style="display:flex;align-items:center;gap:18px">
+    <div class="circle" style="width:64px;height:64px">{SHRUG.format(w=46, h=38, s=9)}</div>
+    <div style="display:flex;align-items:baseline;gap:10px"><span style="font-size:18px;font-weight:700;letter-spacing:0.28em">THE DAILY</span>
+    <span class="serif" style="font-style:italic;font-size:40px">Shrug</span></div></div>
+    <span style="font-size:22px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:{RED}">{e(date_label)}</span></div>
   <div class="rule"></div></div>
-<div class="stack" style="gap:48px">
-  <div class="circle" style="width:280px;height:280px">{SHRUG.format(w=210, h=175, s=7)}</div>
-  <div class="stack"><div style="font-size:40px;font-weight:700;letter-spacing:0.32em">THE DAILY</div>
-    <div class="serif" style="font-style:italic;font-size:250px;line-height:0.92;margin-top:4px">Shrug</div></div>
-  <p class="serif" style="margin:0;font-size:56px;line-height:1.15;max-width:820px">Today's news, explained to a baffled world.</p>
+<div class="stack" style="gap:44px">
+  <div style="font-size:26px;font-weight:700;letter-spacing:0.18em;color:{RED}">{e(lead['label'].upper())}</div>
+  <h1 class="serif" style="margin:0;font-size:{lead.get('cover_headline_px', 116)}px;line-height:1.02">{e(lead['headline'])}</h1>
+  <p class="serif" style="margin:0;font-style:italic;font-size:46px;line-height:1.2;color:#555">{e(more_line)}</p>
 </div>
 <div class="stack" style="gap:28px"><div class="rule"></div>
-  <div class="row" style="font-size:24px;color:#555"><span>{n} stories, shrugged · Satire</span>
-  <span style="color:{INK};font-weight:700">Swipe →</span></div></div>
+  <div class="row" style="font-size:24px;color:#555"><span>Satire · 01 / {total:02d}</span>
+  <span style="color:{INK};font-weight:700;font-size:30px">Swipe →</span></div></div>
 """)
 
 
@@ -96,7 +103,7 @@ def main(spec_path: str) -> None:
     if not 1 <= len(stories) <= 5:
         sys.exit("need 1-5 stories")
     total = len(stories) + 1
-    pages = [cover(spec["date_label"], len(stories), total)]
+    pages = [cover(spec["date_label"], stories[0], len(stories), total)]
     pages += [story(i, total, s) for i, s in enumerate(stories, start=1)]
     out_dir = spec_file.parent
     with sync_playwright() as p:

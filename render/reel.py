@@ -1,13 +1,26 @@
 #!/usr/bin/env python3
-"""Render a Daily Shrug Reel (1080x1920 MP4) from the same post.json as the carousel.
+"""Render Daily Shrug Reels (1080x1920 MP4) from the same post.json as the carousel.
 
-Usage: python3 render/reel.py posts/YYYY-MM-DD/post.json [--music path/to/track.(wav|mp3|m4a)]
-Writes reel.mp4 and reel-cover.jpg next to post.json. Without --music, an original
-music bed is generated (render/musicbed.py), so there is nothing to license.
+Usage:
+  python3 render/reel.py posts/YYYY-MM-DD/post.json --story N   # single-story Reel (default use)
+  python3 render/reel.py posts/YYYY-MM-DD/post.json             # digest Reel of all stories
+  add --music path/to/track.(wav|mp3|m4a) to use a track instead of the generated bed.
 
-Each story is shown once (6 s): label, headline, the facts, then the sign-off.
-Per-story key "reel_line": the facts in one short line (~110 characters); falls back to "body".
-Optional top-level "reel_intro": cover subline (default "Today's news, explained to a baffled world.").
+Single-story Reel (~14 s) writes reel-N.mp4 and reel-N-cover.jpg:
+  0.0 s  the headline, large, with its label (no title card: frame 0 is the hook)
+  +2.6 s the facts (reel_line) appear under it
+  +5.2 s the sign-off appears
+  then a short end card: the share line, "Satire", @the.daily.shrug
+The layout never moves between steps, so each step reads as text appearing. A slow
+push-in runs from frame 0. The cover is frame 0 (the headline).
+
+Digest Reel writes reel.mp4 and reel-cover.jpg: each story (5 s) in order, then the
+end card. No intro card.
+
+Per-story keys used: label, headline, reel_line (falls back to body), signoff,
+optional share_line (end card, e.g. "Send this to someone who still owns a fax machine.").
+Without share_line the end card says "Send this to someone who needs to know."
+Every frame carries "Satire" in the header.
 """
 
 import argparse
@@ -25,85 +38,58 @@ import render as R  # noqa: E402
 import musicbed  # noqa: E402
 
 W, H = 1080, 1920
+FPS = 30
+FADE = 0.3
+DEFAULT_SHARE = "Send this to someone who needs to know."
 # Reels UI covers roughly the top 220 px and bottom 420 px: keep text inside.
 CSS = R.BASE_CSS + f"""
-.slide {{ width: {W}px; height: {H}px; padding: 260px 96px 480px; justify-content: center; gap: 56px; }}
+.slide {{ width: {W}px; height: {H}px; padding: 280px 96px 460px; justify-content: center; position: relative; }}
 .tag {{ position: absolute; left: 96px; right: 96px; display: flex; justify-content: space-between; align-items: center; }}
+.hide {{ visibility: hidden; }}
 """
 e = html.escape
 
 
 def page(inner: str) -> str:
-    return f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}</style></head><body><div class='slide' id='s' style='position:relative'>{inner}</div></body></html>"
+    return f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}</style></head><body><div class='slide' id='s'>{inner}</div></body></html>"
 
 
 def header() -> str:
-    return f"""<div class="tag" style="top:180px"><div style="display:flex;align-items:center;gap:18px">
-<div class="circle" style="width:64px;height:64px">{R.SHRUG.format(w=46, h=38, s=9)}</div>
-<div style="display:flex;align-items:baseline;gap:10px"><span style="font-size:18px;font-weight:700;letter-spacing:0.28em">THE DAILY</span>
-<span class="serif" style="font-style:italic;font-size:40px">Shrug</span></div></div>
-<span style="font-size:22px;color:#555">Satire</span></div>"""
+    return f"""<div class="tag" style="top:180px"><div style="display:flex;align-items:center;gap:16px">
+<div class="circle" style="width:56px;height:56px">{R.SHRUG.format(w=40, h=33, s=9)}</div>
+<div style="display:flex;align-items:baseline;gap:10px"><span style="font-size:17px;font-weight:700;letter-spacing:0.28em">THE DAILY</span>
+<span class="serif" style="font-style:italic;font-size:36px">Shrug</span></div></div>
+<span style="font-size:26px;font-weight:700;letter-spacing:0.12em;color:#555">SATIRE</span></div>"""
 
 
-def intro(date_label: str, subline: str) -> str:
-    return page(
-        f"""{header()}
-<div class="stack" style="gap:44px">
-<div style="font-size:26px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:{R.RED}">{e(date_label)}</div>
-<div class="circle" style="width:300px;height:300px">{R.SHRUG.format(w=225, h=188, s=7)}</div>
-<div class="stack"><div style="font-size:44px;font-weight:700;letter-spacing:0.32em">THE DAILY</div>
-<div class="serif" style="font-style:italic;font-size:270px;line-height:0.92">Shrug</div></div>
-<p class="serif" style="margin:0;font-size:60px;line-height:1.15">{e(subline)}</p></div>"""
-    )
-
-
-def story(i: int, s: dict) -> str:
-    """One shot per story: label, headline, the facts in one line, then the sign-off."""
+def story(label: str, s: dict, step: int) -> str:
+    """step 1: label + headline; 2: + facts; 3: + sign-off. Hidden parts keep their space."""
     facts = s.get("reel_line") or s["body"]
+    px = s.get("reel_headline_px", 106)
+    h2 = "" if step >= 2 else " hide"
+    h3 = "" if step >= 3 else " hide"
     return page(
         f"""{header()}
-<div class="stack" style="gap:44px">
-<div style="font-size:28px;font-weight:700;letter-spacing:0.18em;color:{R.RED}">{i:02d} · {e(s['label'].upper())}</div>
-<h2 class="serif" style="margin:0;font-size:92px;line-height:1.04">{e(s['headline'])}</h2>
-<p style="margin:0;font-size:42px;line-height:1.42;color:#333">{e(facts)}</p>
-<div style="height:2px;background:{R.INK}"></div>
-<div class="serif" style="font-style:italic;font-size:60px;line-height:1.15;color:{R.RED}">{e(s['signoff'])}</div></div>"""
+<div class="stack" style="gap:48px">
+<div style="font-size:30px;font-weight:700;letter-spacing:0.18em;color:{R.RED}">{e(label)}</div>
+<h2 class="serif" style="margin:0;font-size:{px}px;line-height:1.03">{e(s['headline'])}</h2>
+<p class="{h2.strip()}" style="margin:0;font-size:44px;line-height:1.4;color:#333">{e(facts)}</p>
+<div class="{h3.strip()}" style="height:2px;background:{R.INK}"></div>
+<div class="serif{h3}" style="font-style:italic;font-size:62px;line-height:1.15;color:{R.RED}">{e(s['signoff'])}</div></div>"""
     )
 
 
-def outro() -> str:
+def end_card(share: str) -> str:
     return page(
         f"""{header()}
-<div class="stack" style="gap:48px;align-items:flex-start">
-<div class="circle" style="width:200px;height:200px">{R.SHRUG.format(w=150, h=125, s=7)}</div>
-<h2 class="serif" style="margin:0;font-size:110px;line-height:1.04">That's the news.<br><span style="font-style:italic;color:{R.RED}">Shrug.</span></h2>
-<p style="margin:0;font-size:44px;line-height:1.4;color:#333">Follow @the.daily.shrug for tomorrow's.</p></div>"""
+<div class="stack" style="gap:52px;margin-top:220px;align-items:flex-start">
+<div class="circle" style="width:180px;height:180px">{R.SHRUG.format(w=135, h=112, s=7)}</div>
+<h2 class="serif" style="margin:0;font-size:96px;line-height:1.06">{e(share)}</h2>
+<p style="margin:0;font-size:40px;line-height:1.4;color:#333">Satire, daily. <b style="color:{R.INK}">@the.daily.shrug</b></p></div>"""
     )
 
 
-def main() -> None:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("spec")
-    ap.add_argument("--music")
-    a = ap.parse_args()
-    spec_file = Path(a.spec).resolve()
-    spec = json.loads(spec_file.read_text())
-    out_dir = spec_file.parent
-
-    # (html, seconds) in order
-    shots = [
-        (
-            intro(
-                spec["date_label"],
-                spec.get("reel_intro", "Today's news, explained to a baffled world."),
-            ),
-            3.0,
-        )
-    ]
-    for i, s in enumerate(spec["stories"], start=1):
-        shots.append((story(i, s), 6.0))
-    shots.append((outro(), 3.0))
-
+def build(shots, out_mp4: Path, cover: Path, music_arg) -> float:
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)
         tmp = R.FONTS.parent / "_reel.html"
@@ -123,72 +109,75 @@ def main() -> None:
                 pg.locator("#s").screenshot(path=str(f))
                 pngs.append(f)
                 if n == 0:
-                    pg.locator("#s").screenshot(
-                        path=str(out_dir / "reel-cover.jpg"), type="jpeg", quality=92
-                    )
+                    pg.locator("#s").screenshot(path=str(cover), type="jpeg", quality=92)
             b.close()
         tmp.unlink(missing_ok=True)
 
-        fade = 0.35
         durs = [d for _, d in shots]
-        total = sum(durs) + fade
-        music = Path(a.music) if a.music else td / "bed.wav"
-        if not a.music:
+        total = sum(durs) + FADE
+        music = Path(music_arg) if music_arg else td / "bed.wav"
+        if not music_arg:
             musicbed.write(music, seconds=total + 0.5)
 
         cmd = ["ffmpeg", "-y", "-loglevel", "error"]
         for f, d in zip(pngs, durs):
-            cmd += ["-loop", "1", "-t", f"{d + fade:.2f}", "-i", str(f)]
+            cmd += ["-loop", "1", "-framerate", str(FPS), "-t", f"{d + FADE:.2f}", "-i", str(f)]
         cmd += ["-i", str(music)]
-        # gentle push-in on every shot, then crossfade chain
-        parts = []
-        for k, d in enumerate(durs):
-            frames = int((d + fade) * 30)
-            parts.append(
-                f"[{k}:v]scale=1188:-2,zoompan=z='1+0.04*on/{frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={W}x{H}:fps=30,format=yuv420p,setsar=1[v{k}]"
-            )
+        parts = [f"[{k}:v]scale=1188:-2,format=yuv420p,setsar=1[v{k}]" for k in range(len(durs))]
         for k in range(1, len(durs)):
-            offset = sum(
-                durs[:k]
-            )  # inputs are d+fade long, so each fade starts at the running sum
             src = "v0" if k == 1 else f"x{k - 1}"
             parts.append(
-                f"[{src}][v{k}]xfade=transition=fade:duration={fade}:offset={offset:.2f}[x{k}]"
+                f"[{src}][v{k}]xfade=transition=fade:duration={FADE}:offset={sum(durs[:k]):.2f}[x{k}]"
             )
-        last = f"x{len(durs) - 1}"
-        a_idx = len(pngs)
+        last = "v0" if len(durs) == 1 else f"x{len(durs) - 1}"
+        nframes = int(total * FPS)
+        # one continuous slow push-in over the whole Reel, moving from frame 0
         parts.append(
-            f"[{a_idx}:a]atrim=0:{total:.2f},afade=t=in:d=0.3,afade=t=out:st={total - 1.5:.2f}:d=1.5[a]"
+            f"[{last}]zoompan=z='1.0+0.045*on/{nframes}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},format=yuv420p[vout]"
         )
+        a_idx = len(pngs)
+        # music at full level from the first frame; short fade out only
+        parts.append(f"[{a_idx}:a]atrim=0:{total:.2f},afade=t=out:st={total - 1.0:.2f}:d=1.0[a]")
         cmd += [
-            "-filter_complex",
-            ";".join(parts),
-            "-map",
-            f"[{last}]",
-            "-map",
-            "[a]",
-            "-t",
-            f"{total:.2f}",
-            "-r",
-            "30",
-            "-c:v",
-            "libx264",
-            "-preset",
-            "veryfast",
-            "-crf",
-            "20",
-            "-pix_fmt",
-            "yuv420p",
-            "-c:a",
-            "aac",
-            "-b:a",
-            "160k",
-            "-movflags",
-            "+faststart",
-            str(out_dir / "reel.mp4"),
+            "-filter_complex", ";".join(parts),
+            "-map", "[vout]", "-map", "[a]",
+            "-t", f"{total:.2f}", "-r", str(FPS),
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
+            str(out_mp4),
         ]
         subprocess.run(cmd, check=True)
-    print(out_dir / "reel.mp4", f"{total:.1f}s")
+    return total
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("spec")
+    ap.add_argument("--story", type=int, help="1-based story number for a single-story Reel")
+    ap.add_argument("--music")
+    a = ap.parse_args()
+    spec_file = Path(a.spec).resolve()
+    spec = json.loads(spec_file.read_text())
+    out_dir = spec_file.parent
+    stories = spec["stories"]
+
+    if a.story:
+        if not 1 <= a.story <= len(stories):
+            sys.exit(f"--story must be 1..{len(stories)}")
+        s = stories[a.story - 1]
+        label = s["label"].upper()
+        shots = [(story(label, s, 1), 2.6), (story(label, s, 2), 2.6), (story(label, s, 3), 4.6),
+                 (end_card(s.get("share_line") or DEFAULT_SHARE), 2.6)]
+        out, cover = out_dir / f"reel-{a.story}.mp4", out_dir / f"reel-{a.story}-cover.jpg"
+    else:
+        shots = []
+        for i, s in enumerate(stories, start=1):
+            shots.append((story(f"{i:02d} · {s['label'].upper()}", s, 3), 5.0))
+        shots.append((end_card(spec.get("share_line") or DEFAULT_SHARE), 2.0))
+        out, cover = out_dir / "reel.mp4", out_dir / "reel-cover.jpg"
+
+    total = build(shots, out, cover, a.music)
+    print(out, f"{total:.1f}s")
 
 
 if __name__ == "__main__":
