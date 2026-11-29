@@ -1,0 +1,33 @@
+{
+  "date_label": "Sunday 29 November",
+  "stories": [
+    {
+      "label": "Politics",
+      "headline": "Spain votes early to settle the housing question",
+      "body": "Spain holds a snap general election today, eight months early, after Prime Minister Pedro Sánchez's bills on rents and evictions failed in parliament. Housing and immigration dominate. Polls suggest the conservative PP will win most seats but may need far-right Vox to reach 176 of 350. The rent is due as usual.",
+      "signoff": "The housing market has not been asked.",
+      "reel_line": "Spain votes today in a snap election called over housing. Polls put the PP ahead but short of a majority."
+    },
+    {
+      "label": "Parades",
+      "headline": "Thanksgiving parade arrives two days after Thanksgiving",
+      "body": "For the first time in its history, the Macy's Thanksgiving Day Parade was postponed by weather, as a coastal storm threatened gusts of up to 65 mph. The 100th parade went ahead on Saturday morning instead, with the same balloons and floats and 1,000 clowns. Tom Turkey made his way downtown regardless, now technically a leftover.",
+      "signoff": "The turkey was not consulted.",
+      "reel_line": "A storm postponed the 100th Macy's Thanksgiving Day Parade for the first time ever. It marched on Saturday."
+    },
+    {
+      "label": "Tech",
+      "headline": "Google asks the rocket company if it has computers spare",
+      "body": "Elon Musk said on X on Saturday that Google has \"expressed interest in renting more compute\" from SpaceX. Google already pays SpaceX $920 million a month for about 110,000 Nvidia chips, under a deal running to June 2029. No new agreement has been announced. Musk added that rental prices are rising, which is what landlords tend to add.",
+      "signoff": "No comment yet from the tenant.",
+      "reel_line": "Musk says Google wants to rent more computing power from SpaceX, on top of a $920 million-a-month deal."
+    },
+    {
+      "label": "Economy",
+      "headline": "France keeps its grade, loses the nice comment",
+      "body": "S&P Global kept France's credit rating at A+ but cut its outlook from stable to negative, citing budget pressure, weak growth and political fragmentation. It expects a deficit of 5.5% of GDP this year. Fitch and Moody's already had France on negative, so all three agencies now agree, which is more than its parliament tends to manage.",
+      "signoff": "The budget remains forthcoming.",
+      "reel_line": "S&P kept France's credit rating at A+ but cut its outlook to negative. All three big agencies now agree."
+    }
+  ]
+}

@@ -2,32 +2,32 @@
   "date_label": "Sunday 29 November",
   "stories": [
     {
-      "label": "Politics",
-      "headline": "Spain votes early to settle the housing question",
-      "body": "Spain holds a snap general election today, eight months early, after Prime Minister Pedro Sánchez's bills on rents and evictions failed in parliament. Housing and immigration dominate. Polls suggest the conservative PP will win most seats but may need far-right Vox to reach 176 of 350. The rent is due as usual.",
-      "signoff": "The housing market has not been asked.",
-      "reel_line": "Spain votes today in a snap election called over housing. Polls put the PP ahead but short of a majority."
+      "label": "EARTHQUAKES",
+      "headline": "Phones warn Los Angeles of the earthquake it is having",
+      "body": "A magnitude 5.0 earthquake struck off Manhattan Beach at 9:30 a.m. on Saturday and was felt from Lancaster to San Diego County. The USGS early-warning system sent phone alerts. In some places they chimed as the shaking began. A 4.6 followed two hours later. No major damage was reported.",
+      "signoff": "The ground did not wait for the notification.",
+      "reel_line": "A magnitude 5.0 quake hit off Manhattan Beach on Saturday. Some phone alerts arrived as the shaking began.",
+      "share_line": "Send this to the friend who replies after the event."
     },
     {
-      "label": "Parades",
-      "headline": "Thanksgiving parade arrives two days after Thanksgiving",
-      "body": "For the first time in its history, the Macy's Thanksgiving Day Parade was postponed by weather, as a coastal storm threatened gusts of up to 65 mph. The 100th parade went ahead on Saturday morning instead, with the same balloons and floats and 1,000 clowns. Tom Turkey made his way downtown regardless, now technically a leftover.",
-      "signoff": "The turkey was not consulted.",
-      "reel_line": "A storm postponed the 100th Macy's Thanksgiving Day Parade for the first time ever. It marched on Saturday."
+      "label": "SHOPPING",
+      "headline": "Day of gratitude followed by $13.1bn day of wanting",
+      "body": "The day after Thanksgiving, Americans spent $13.1 billion online, according to Adobe Analytics, up from $11.8 billion last year. Adobe expects Cyber Monday to be bigger still, at about $15.1 billion. Thankfulness is now observed for one day, then fulfilled in three to five business days.",
+      "signoff": "Gratitude ships separately.",
+      "reel_line": "Americans spent $13.1 billion online on Black Friday, per Adobe. Cyber Monday is forecast at $15.1 billion.",
+      "share_line": "Send this to someone whose thanks came by courier."
     },
     {
-      "label": "Tech",
-      "headline": "Google asks the rocket company if it has computers spare",
-      "body": "Elon Musk said on X on Saturday that Google has \"expressed interest in renting more compute\" from SpaceX. Google already pays SpaceX $920 million a month for about 110,000 Nvidia chips, under a deal running to June 2029. No new agreement has been announced. Musk added that rental prices are rising, which is what landlords tend to add.",
-      "signoff": "No comment yet from the tenant.",
-      "reel_line": "Musk says Google wants to rent more computing power from SpaceX, on top of a $920 million-a-month deal."
-    },
-    {
-      "label": "Economy",
-      "headline": "France keeps its grade, loses the nice comment",
-      "body": "S&P Global kept France's credit rating at A+ but cut its outlook from stable to negative, citing budget pressure, weak growth and political fragmentation. It expects a deficit of 5.5% of GDP this year. Fitch and Moody's already had France on negative, so all three agencies now agree, which is more than its parliament tends to manage.",
-      "signoff": "The budget remains forthcoming.",
-      "reel_line": "S&P kept France's credit rating at A+ but cut its outlook to negative. All three big agencies now agree."
+      "label": "BUREAUCRACY",
+      "headline": "Benefits website locks everyone out to keep one out",
+      "body": "Britain's Department for Work and Pensions took its online benefit and pension portals offline on Friday after spotting suspicious activity. On Saturday it confirmed an attempt to gain unauthorised access. Payments continue as normal, and nobody will be penalised for missing claim conditions while the site is down.",
+      "signoff": "Please continue to hold.",
+      "reel_line": "The UK benefits department took its online portals offline after an attempted cyber-attack. Payments continue."
     }
-  ]
+  ],
+  "captions": {
+    "carousel": "Phones warn LA of the earthquake it is already having (satire).\n\n1. Phones warn Los Angeles of the earthquake it is having\n2. Day of gratitude followed by $13.1bn day of wanting\n3. Benefits website locks everyone out to keep one out\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to someone who reads the news after it happens.\n\n#TheDailyShrug #Satire #News #Earthquake #BlackFriday",
+    "reel_1": "Phones warn Los Angeles of the earthquake it is having (satire).\n\nPer LAist: a magnitude 5.0 earthquake struck off Manhattan Beach on Saturday morning. USGS early-warning alerts went out, and in some places phones chimed as the shaking began. No major damage was reported.\n\nSend this to the friend who replies after the event.\n\n#TheDailyShrug #Satire #Earthquake #LosAngeles #News",
+    "reel_2": "Day of gratitude followed by $13.1bn day of wanting (satire).\n\nPer Reuters, citing Adobe Analytics: Americans spent $13.1 billion online on Black Friday, up from $11.8 billion last year. Cyber Monday is forecast at about $15.1 billion.\n\nSend this to someone whose thanks came by courier.\n\n#TheDailyShrug #Satire #BlackFriday #Shopping #News"
+  }
 }
