@@ -1,0 +1,40 @@
+{
+  "date_label": "Monday 30 November",
+  "stories": [
+    {
+      "label": "RECORDS",
+      "headline": "Marching band fitted with chips to prove it is large",
+      "body": "On Sunday, 13,919 people paraded along the Los Próceres promenade in Caracas, a Guinness World Record for the largest marching band, Euronews reports. Each participant wore an electronic chip so they could be counted as they passed. The previous record, 12,269, was set at the Osaka Expo in 2025.",
+      "signoff": "Nobody was allowed to march on the spot.",
+      "reel_line": "13,919 people marched in Caracas on Sunday for a band world record. Each wore a chip so they could be counted.",
+      "share_line": "Send this to someone who needs proof they showed up."
+    },
+    {
+      "label": "SPACE",
+      "headline": "Space website confirms the moon is not melting",
+      "body": "NASA astronaut Anil Menon photographed moonset from the International Space Station on 24 November with a 400mm lens. Earth's clouds and atmosphere wrap it in a blue haze, so the moon appears to melt into the horizon. Space.com, publishing the photos on Monday, stressed that it is an optical illusion.",
+      "signoff": "The moon is fine. It would like that noted.",
+      "reel_line": "An astronaut on the ISS photographed the moon setting through Earth's atmosphere. It looks like melting. It isn't.",
+      "share_line": "Send this to someone who worries about the moon."
+    },
+    {
+      "label": "SHOPPING",
+      "headline": "Record Cyber Monday half-powered by things costing more",
+      "body": "Adobe Analytics expects Americans to spend more than $15 billion online on Cyber Monday for the first time, up 6% on last year, AP reports. The National Retail Federation and Mastercard expect higher prices to make up about half of this year's holiday sales growth. Popular items include espresso machines and squishy toys.",
+      "signoff": "The squishy toy, at least, gives a little.",
+      "reel_line": "Cyber Monday is set to pass $15bn online for the first time. About half of holiday sales growth is higher prices."
+    },
+    {
+      "label": "TECH",
+      "headline": "The cloud is now 130 metres from someone's house",
+      "body": "Data centres used 23% of Ireland's metered electricity last year, up from 5% in 2015. In Naas, near Dublin, a Microsoft site boundary sits 130 metres from family homes. A Finnish petition for stricter rules has passed 100,000 signatures. The EU still aims to triple data-centre capacity within seven years, Euronews reports.",
+      "signoff": "The cloud has applied for planning permission.",
+      "reel_line": "Data centres used 23% of Ireland's metered electricity last year. Local opposition is growing across Europe."
+    }
+  ],
+  "captions": {
+    "carousel": "Record marching band fitted with chips to prove it is large (satire).\n\n1. Marching band fitted with chips to prove it is large\n2. Space website confirms the moon is not melting\n3. Record Cyber Monday half-powered by things costing more\n4. The cloud is now 130 metres from someone's house\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to someone who needs proof they showed up.\n\n#TheDailyShrug #Satire #News #WorldRecord #Space",
+    "reel_1": "Marching band fitted with chips to prove it is large (satire).\n\nPer Euronews: 13,919 people paraded in Caracas on Sunday, a Guinness World Record for the largest marching band. Each participant wore an electronic chip to be counted. The previous record was 12,269, set at the Osaka Expo in 2025.\n\nSend this to someone who needs proof they showed up.\n\n#TheDailyShrug #Satire #MarchingBand #WorldRecord #Caracas",
+    "reel_2": "Space website confirms the moon is not melting (satire).\n\nPer Space.com: NASA astronaut Anil Menon photographed moonset from the International Space Station. Earth's atmosphere makes the moon appear to melt into the horizon. It is an optical illusion.\n\nSend this to someone who worries about the moon.\n\n#TheDailyShrug #Satire #Moon #Space #ISS"
+  }
+}
