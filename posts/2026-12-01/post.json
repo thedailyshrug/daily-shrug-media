@@ -1,0 +1,40 @@
+{
+  "date_label": "Tuesday 1 December",
+  "stories": [
+    {
+      "label": "SPACE",
+      "headline": "Fastest object ever built visits sun, won't text back",
+      "body": "NASA's Parker Solar Probe makes its 30th close pass of the sun tonight, about 3.8 million miles above the surface at roughly 430,000 mph, EarthSky reports. It flies through the corona on autopilot and is out of contact around closest approach. Updates are expected later in the week.",
+      "signoff": "It is not ignoring you. It is busy.",
+      "reel_line": "NASA's Parker Solar Probe passes 3.8 million miles from the sun tonight. It is out of contact until later this week.",
+      "share_line": "Send this to someone who goes quiet on holiday."
+    },
+    {
+      "label": "TECH",
+      "headline": "Printer QR code finds new, unrelated line of work",
+      "body": "Xerox says QR codes on service labels on some UK printers use an old web address from Arena Group, a firm it bought in 2020. The domain lapsed and was re-registered in October; BleepingComputer found it now shows adult content. Xerox is sending replacement labels and says its systems were not compromised.",
+      "signoff": "Please consult the manual. Not that one.",
+      "reel_line": "Xerox is replacing QR labels on some UK printers. The old web address lapsed and now leads to an adult site.",
+      "share_line": "Send this to whoever looks after the office printer."
+    },
+    {
+      "label": "WORDS",
+      "headline": "Dictionary picks a word for nonsense nobody asked for",
+      "body": "Oxford University Press has named 'slopaganda' its 2026 Word of the Year: low-quality propaganda made with generative AI and spread widely online. Its use rose 1,300% in a year. It beat doomerism, microdrama and post-literate. Last year's word was rage bait; the year before, brain rot.",
+      "signoff": "Read in order, the shortlist is a weather report.",
+      "reel_line": "Oxford's 2026 Word of the Year is 'slopaganda': low-quality propaganda made with generative AI."
+    },
+    {
+      "label": "GAMES",
+      "headline": "Awards for old-fashioned games defeated by the future",
+      "body": "This year's Atari Homebrew Awards, for new games on classic Atari machines, have been cancelled, Tom's Hardware reports. Organisers could not reliably tell hand-coded entries from AI-coded ones, and some developers were releasing several games a week. They hope to return once things settle.",
+      "signoff": "The joystick still has one button. It is keeping its options open.",
+      "reel_line": "The Atari Homebrew Awards were cancelled. Organisers could not tell hand-coded games from AI-coded ones."
+    }
+  ],
+  "captions": {
+    "carousel": "NASA's Parker Solar Probe flies past the sun, out of contact (satire).\n\n1. Fastest object ever built visits sun, won't text back\n2. Printer QR code finds new, unrelated line of work\n3. Dictionary picks a word for nonsense nobody asked for\n4. Awards for old-fashioned games defeated by the future\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to someone who goes quiet on holiday.\n\n#TheDailyShrug #Satire #News #Space #Tech",
+    "reel_1": "Fastest object ever built visits sun, won't text back (satire).\n\nPer EarthSky: NASA's Parker Solar Probe makes its 30th close pass of the sun tonight, about 3.8 million miles above the surface at roughly 430,000 mph. It is out of contact around closest approach, with updates expected later in the week.\n\nSend this to someone who goes quiet on holiday.\n\n#TheDailyShrug #Satire #Space #NASA #Sun",
+    "reel_2": "Printer QR code finds new, unrelated line of work (satire).\n\nPer BleepingComputer: Xerox is replacing QR service labels on some UK printers. They used an old Arena Group web address that lapsed and now shows adult content. Xerox says its systems were not compromised.\n\nSend this to whoever looks after the office printer.\n\n#TheDailyShrug #Satire #Tech #Printers #Xerox"
+  }
+}
