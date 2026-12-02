@@ -1,0 +1,38 @@
+{
+  "date_label": "Wednesday 2 December",
+  "stories": [
+    {
+      "label": "FOOD",
+      "headline": "Nation eats sandwiches faster than crusts can be removed",
+      "body": "J.M. Smucker says demand for Uncrustables, its frozen crustless peanut butter and jelly sandwiches, is outpacing supply, CNN reports. Its factories are at full capacity and sales rose 15% last quarter. It is ramping up its Colorado and Kentucky plants and will expand in Alabama this spring.",
+      "signoff": "The crusts, wherever they go, are not in short supply.",
+      "reel_line": "Smucker says demand for Uncrustables is outpacing supply. Its factories are already at full capacity.",
+      "share_line": "Send this to someone with a freezer full of them."
+    },
+    {
+      "label": "JOBS",
+      "headline": "Santa undercut by a cheaper Santa",
+      "body": "AI Santa phone calls are competing with human ones this year, NPR's Planet Money reports. One firm charges $14.95 for an AI Santa call booked by Dec. 22. A long-running human Santa call service charges $44.95 early and $79.95 on Christmas Eve, and says AI rivals now rank above it in search.",
+      "signoff": "The reindeer are said to be watching the situation closely.",
+      "reel_line": "AI Santa calls start at $14.95. A human Santa call on Christmas Eve costs $79.95, per NPR.",
+      "share_line": "Send this to someone who still believes in human Santa."
+    },
+    {
+      "label": "AIR TRAVEL",
+      "headline": "Two routers disagree, nation stays on the ground",
+      "body": "The 13 November nationwide ground stop that held thousands of US flights was caused by two incompatible types of routers, FAA contractor L3Harris says. A new router in El Dorado, Arkansas, sent thousands of connection attempts, flooding older parts of the network. It was the longest nationwide ground stop since 2001.",
+      "signoff": "Have you tried turning the country off and on again?"
+    },
+    {
+      "label": "COURTS",
+      "headline": "Supreme Court asked how much beer a plane is worth",
+      "body": "The Supreme Court heard an Alaska bush pilot's challenge to the state's seizure of his plane, worth about $95,000, after he flew beer into Beaver, a dry village of 48 people. He was also fined $1,500. The justices seemed divided on whether the forfeiture is an excessive fine, SCOTUSblog reports.",
+      "signoff": "The beer has not been asked for comment."
+    }
+  ],
+  "captions": {
+    "carousel": "Uncrustables demand outpaces supply, Smucker says (satire).\n\n1. Nation eats sandwiches faster than crusts can be removed\n2. Santa undercut by a cheaper Santa\n3. Two routers disagree, nation stays on the ground\n4. Supreme Court asked how much beer a plane is worth\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to someone with a freezer full of Uncrustables.\n\n#TheDailyShrug #Satire #News #Uncrustables #Food",
+    "reel_1": "Nation eats sandwiches faster than crusts can be removed (satire).\n\nPer CNN: J.M. Smucker says demand for Uncrustables is outpacing supply. Its factories are at full capacity and sales rose 15% last quarter, so it is ramping up its Colorado and Kentucky plants and expanding in Alabama this spring.\n\nSend this to someone with a freezer full of them.\n\n#TheDailyShrug #Satire #Uncrustables #Food #PBJ",
+    "reel_2": "Santa undercut by a cheaper Santa (satire).\n\nPer NPR's Planet Money: AI Santa phone calls start at $14.95 this year, while a long-running human Santa call service charges $44.95 early and $79.95 on Christmas Eve, and says AI rivals now outrank it in search.\n\nSend this to someone who still believes in human Santa.\n\n#TheDailyShrug #Satire #Santa #AI #Christmas"
+  }
+}
