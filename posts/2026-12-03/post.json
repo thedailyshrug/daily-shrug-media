@@ -1,0 +1,38 @@
+{
+  "date_label": "Thursday 3 December",
+  "stories": [
+    {
+      "label": "TECH",
+      "headline": "LinkedIn's thought leaders turn out to be thoughts",
+      "body": "About 41% of LinkedIn posts scanned by GPTZero's browser extension in October were flagged as AI-generated, Bloomberg reports. That is despite LinkedIn limiting low-effort AI posts in May and adding a 'Seems like AI slop' report button in July. LinkedIn says views of slop posts are down 40% since April.",
+      "signoff": "The posts were humbled to announce this.",
+      "reel_line": "GPTZero flagged about 41% of LinkedIn posts it scanned in October as AI-written, per Bloomberg.",
+      "share_line": "Send this to someone who is humbled to announce."
+    },
+    {
+      "label": "CRYPTO",
+      "headline": "Hackers served court papers, a few dimes at a time",
+      "body": "Binance's lawyers served an Abu Dhabi court's freeze order on the wallets linked to a $6.3bn October hack, which the FBI ties to North Korea, by sending tiny bitcoin payments to 23,444 addresses, CoinDesk reports. Each carried a notice in English, Korean and Chinese. The whole mailing cost about $5,800.",
+      "signoff": "No reply has been received. The postage was non-refundable.",
+      "reel_line": "Binance served a court freeze order on hack-linked wallets via tiny bitcoin payments to 23,444 addresses.",
+      "share_line": "Send this to someone who never opens their post."
+    },
+    {
+      "label": "SPACE",
+      "headline": "Water bears fit for Mars, provided they stay asleep",
+      "body": "Dried-out, dormant tardigrades could survive more than 1,000 years on Mars if shielded from radiation, Penn State Altoona researchers report in Astrobiology. They exposed 6,000 to simulated Martian conditions for 28 days. The catch: the tardigrades did poorly once rehydrated in simulated Martian soil, Space.com reports.",
+      "signoff": "Waking up, as ever, remains the hard part."
+    },
+    {
+      "label": "TRANSPORT",
+      "headline": "Teenagers given a car that won't let them drive",
+      "body": "Waymo has opened its robotaxis to riders aged 13 to 17 in six more cities, TechCrunch reports: Dallas, Houston, Miami, Orlando, San Antonio and Tampa. Accounts must be linked to a parent or guardian. Teens can then hail rides anywhere in the service area. Phoenix and Nashville already allow it.",
+      "signoff": "The car has asked to be dropped off around the corner."
+    }
+  ],
+  "captions": {
+    "carousel": "About 41% of LinkedIn posts flagged as AI-written (satire).\n\n1. LinkedIn's thought leaders turn out to be thoughts\n2. Hackers served court papers, a few dimes at a time\n3. Water bears fit for Mars, provided they stay asleep\n4. Teenagers given a car that won't let them drive\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to someone who is humbled to announce.\n\n#TheDailyShrug #Satire #News #LinkedIn #AI",
+    "reel_1": "LinkedIn's thought leaders turn out to be thoughts (satire).\n\nPer Bloomberg: about 41% of LinkedIn posts scanned by GPTZero's browser extension in October were flagged as AI-generated, despite LinkedIn's crackdown on low-effort AI posts. LinkedIn says views of AI slop posts are down 40% since April.\n\nSend this to someone who is humbled to announce.\n\n#TheDailyShrug #Satire #LinkedIn #AI #Work",
+    "reel_2": "Hackers served court papers, a few dimes at a time (satire).\n\nPer CoinDesk: Binance's lawyers served an Abu Dhabi court's freeze order on wallets linked to October's $6.3bn hack, which the FBI ties to North Korea, by sending tiny bitcoin payments, about 18 to 33 cents each, to 23,444 addresses, each carrying a notice.\n\nSend this to someone who never opens their post.\n\n#TheDailyShrug #Satire #Bitcoin #Crypto #Binance"
+  }
+}
