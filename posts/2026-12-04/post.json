@@ -1,0 +1,38 @@
+{
+  "date_label": "Friday 4 December",
+  "stories": [
+    {
+      "label": "SPACE",
+      "headline": "Jupiter probe pops home two years after leaving",
+      "body": "NASA's Europa Clipper, launched in October 2024 for Jupiter, swung back past Earth on Thursday at about 3,228 km up. Earth's gravity bent its path and flung it on towards Jupiter, which it reaches in April 2030. While passing, it tested all nine instruments on a planet whose readings are well known. NASA says it is healthy.",
+      "signoff": "It insists it was on the way.",
+      "reel_line": "NASA's Europa Clipper flew 3,228 km past Earth on Thursday to pick up speed for its trip to Jupiter.",
+      "share_line": "Send this to someone who always goes back for their keys."
+    },
+    {
+      "label": "CRYPTO",
+      "headline": "Bitcoin frightened by a computer that can't hack it yet",
+      "body": "Bitcoin fell to about $50,000 on Friday, roughly 60% below its October 2025 peak, Yahoo Finance reports, amid fears that quantum computers could one day break its encryption. Coinbase's CEO called a \"code red\" to speed up post-quantum protections. The same report notes quantum computers cannot hack bitcoin today.",
+      "signoff": "The computer has not yet been informed.",
+      "reel_line": "Bitcoin fell to about $50,000 on fears that future quantum computers could break its encryption.",
+      "share_line": "Send this to someone who checks the price hourly."
+    },
+    {
+      "label": "TECH",
+      "headline": "Linux firewall hole found, 21 years after moving in",
+      "body": "A flaw in Linux's Netfilter firewall code, added in a January 2006 update, lets specially crafted IPv6 traffic slip past firewall rules, CSO Online reports. Red Hat rates it 9.1 out of 10. The fix widens one variable that could only count to 255. No attacks using it have been seen.",
+      "signoff": "It had been very quiet. Nobody thought to ask."
+    },
+    {
+      "label": "APPS",
+      "headline": "iPhone's app of the year is a camera",
+      "body": "Apple has named (Not Boring) Camera, a camera app with pro controls and film-style colour presets, its iPhone App of the Year, 9to5Mac reports. The Apple Arcade game of the year is PowerWash Simulator, in which players blast dirt off things with a power washer. Seventeen apps and games won in all.",
+      "signoff": "The phone was said to be quietly flattered."
+    }
+  ],
+  "captions": {
+    "carousel": "NASA's Jupiter probe swings back past Earth (satire).\n\n1. Jupiter probe pops home two years after leaving\n2. Bitcoin frightened by a computer that can't hack it yet\n3. Linux firewall hole found, 21 years after moving in\n4. iPhone's app of the year is a camera\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to someone who always goes back for their keys.\n\n#TheDailyShrug #Satire #News #Space #Tech",
+    "reel_1": "Jupiter probe pops home two years after leaving (satire).\n\nPer NASA: Europa Clipper, launched in October 2024, flew about 3,228 km above Earth on Thursday in a gravity assist that sends it on towards Jupiter, where it arrives in April 2030. NASA says the spacecraft is healthy and on track.\n\nSend this to someone who always goes back for their keys.\n\n#TheDailyShrug #Satire #Space #NASA #Jupiter",
+    "reel_2": "Bitcoin frightened by a computer that can't hack it yet (satire).\n\nPer Yahoo Finance: bitcoin fell to about $50,000 on Friday, roughly 60% below its October 2025 record, amid fears that future quantum computers could break its encryption. Coinbase's CEO called a \"code red\" to speed up post-quantum protections. Quantum computers cannot hack bitcoin today.\n\nSend this to someone who checks the price hourly.\n\n#TheDailyShrug #Satire #Bitcoin #Crypto #Quantum"
+  }
+}
