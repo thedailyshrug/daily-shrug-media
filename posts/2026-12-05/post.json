@@ -1,0 +1,33 @@
+{
+  "date_label": "Saturday 5 December",
+  "stories": [
+    {
+      "label": "SPACE",
+      "headline": "House-sized rock drops by, gives four days' notice",
+      "body": "An asteroid called 2026 WZ4, estimated at 11 to 24 metres across, passed between Earth and the Moon on Friday, about 196,000 km away, roughly half the Moon's distance. Telescopes first spotted it on 30 November, four days earlier. NASA JPL data showed no chance of impact. It did not slow down.",
+      "signoff": "It did not ring the doorbell.",
+      "reel_line": "Asteroid 2026 WZ4, up to 24 m wide, passed half the Moon's distance from Earth on Friday. It was first seen Monday.",
+      "share_line": "Send this to someone who drops by unannounced."
+    },
+    {
+      "label": "MUSIC",
+      "headline": "YouTube stops paying robots for their songs",
+      "body": "YouTube says songs made entirely by AI will no longer earn royalties from YouTube Premium and YouTube Music subscriptions. They can still earn ad money if they pass its originality rules. It is also launching a tool that spots AI copies of participating artists' singing voices, and will recommend fewer low-quality AI tracks.",
+      "signoff": "The robots are said to be considering a day job.",
+      "reel_line": "YouTube says fully AI-made songs will no longer earn subscription royalties, though they can still earn from ads.",
+      "share_line": "Send this to someone whose band is mostly a laptop."
+    },
+    {
+      "label": "WEATHER",
+      "headline": "Minnesota breaks 149-year December record. For rain.",
+      "body": "Minneapolis-St. Paul airport recorded 0.74 inches of rain on Friday, beating the 4 December record of 0.58 inches, set in 1877, FOX 9 reports. Pipestone got 1.17 inches and Rochester 0.82. The rain fell across southern Minnesota and into western Wisconsin. In December. In Minnesota.",
+      "signoff": "Snow has been informed and is reviewing its options.",
+      "reel_line": "Minneapolis-St. Paul got 0.74 inches of rain on Friday, beating a 4 December record set in 1877."
+    }
+  ],
+  "captions": {
+    "carousel": "House-sized asteroid passes closer than the Moon (satire).\n\n1. House-sized rock drops by, gives four days' notice\n2. YouTube stops paying robots for their songs\n3. Minnesota breaks 149-year December record. For rain.\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to someone who drops by unannounced.\n\n#TheDailyShrug #Satire #News #Space #Asteroid",
+    "reel_1": "House-sized rock drops by, gives four days' notice (satire).\n\nPer NASA JPL data, reported by NASA Space News: asteroid 2026 WZ4, an estimated 11 to 24 metres across, passed about 196,000 km from Earth on Friday, roughly half the Moon's distance. It was first spotted on 30 November. There was no chance of impact.\n\nSend this to someone who drops by unannounced.\n\n#TheDailyShrug #Satire #Space #Asteroid #NASA",
+    "reel_2": "YouTube stops paying robots for their songs (satire).\n\nPer Axios and Variety: YouTube says fully AI-generated songs will no longer earn royalties from YouTube Premium and YouTube Music subscriptions. They can still earn ad revenue if they meet its originality rules. It is also launching a tool to detect AI copies of artists' singing voices.\n\nSend this to someone whose band is mostly a laptop.\n\n#TheDailyShrug #Satire #YouTube #Music #AI"
+  }
+}
