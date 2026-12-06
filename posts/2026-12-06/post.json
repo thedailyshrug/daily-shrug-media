@@ -1,0 +1,40 @@
+{
+  "date_label": "Sunday 6 December",
+  "stories": [
+    {
+      "label": "TECH",
+      "headline": "AI detector's boss says people believe it too much",
+      "body": "The head of Pangram, a tool that flags AI-written text, posted on X that many people seem to think it is perfectly accurate. It is not. On writing done by humans and AI together, Pangram's own test labelled it correctly 65% of the time, The Decoder reports. On purely human writing, he puts false alarms at one in 10,000.",
+      "signoff": "This sentence was written by a human. Probably.",
+      "reel_line": "Pangram's CEO says people overtrust its AI detector. In its own test, it spotted mixed human-AI text 65% of the time.",
+      "share_line": "Send this to a teacher with a highlighter and a hunch."
+    },
+    {
+      "label": "WEATHER",
+      "headline": "Minnesota sets a record for snow it hasn't had",
+      "body": "Minneapolis-St. Paul airport has broken its record for the latest first accumulating snow, FOX 9 reports. November brought not even a trace there, a first, and this was the warmest fall on record. No snow is in the forecast, so the record grows every day. On Friday it rained instead, which also set a record.",
+      "signoff": "The shovels have been placed on standby.",
+      "reel_line": "Minneapolis-St. Paul broke its record for the latest first accumulating snow this week. None is in the forecast.",
+      "share_line": "Send this to a Minnesotan who already bought a shovel."
+    },
+    {
+      "label": "RECORDS",
+      "headline": "Freefall flag record lasts almost two months",
+      "body": "Six skydivers unfurled a 448-square-metre Thai flag in freefall over Pattaya on Saturday, Thailand's National Day, The Thaiger reports. Guinness certified it as the largest flag flown in freefall. The previous record, 383 square metres, was set above Pattaya Beach on 7 October. The jump raised 1.5 million baht for a hospital.",
+      "signoff": "October's flag is taking it well.",
+      "reel_line": "Skydivers flew a 448 m² flag in freefall over Pattaya, beating a record set there on 7 October."
+    },
+    {
+      "label": "CARS",
+      "headline": "Ford recalls cars whose dashboards stop dashing",
+      "body": "Ford is recalling 1,130 2019 Mustangs, Lincoln Nautiluses and Lincoln Navigators because the instrument cluster can go completely blank, taking the speedometer and warning lights with it, The Truth About Cars reports. Dealers will reflash the software for free. Owner letters are due on 23 December.",
+      "signoff": "Drivers were left to estimate.",
+      "reel_line": "Ford is recalling 1,130 2019 vehicles whose instrument displays can go blank. Dealers will fix the software free."
+    }
+  ],
+  "captions": {
+    "carousel": "AI detector's CEO says people trust it too much (satire).\n\n1. AI detector's boss says people believe it too much\n2. Minnesota sets a record for snow it hasn't had\n3. Freefall flag record lasts almost two months\n4. Ford recalls cars whose dashboards stop dashing\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to a teacher with a highlighter and a hunch.\n\n#TheDailyShrug #Satire #News #AI #Tech",
+    "reel_1": "AI detector's boss says people believe it too much (satire).\n\nPer The Decoder: Pangram's CEO posted on X that many people seem to think its AI-writing detector is perfectly accurate, and it isn't. In Pangram's own test, it correctly identified text written by humans and AI together 65% of the time. He puts false alarms on purely human writing at one in 10,000.\n\nSend this to a teacher with a highlighter and a hunch.\n\n#TheDailyShrug #Satire #AI #Tech #Teachers",
+    "reel_2": "Minnesota sets a record for snow it hasn't had (satire).\n\nPer FOX 9: Minneapolis-St. Paul airport has broken its record for the latest first accumulating snow. There was no trace of snow there in November, a first, after the warmest fall on record. No snow is in the forecast.\n\nSend this to a Minnesotan who already bought a shovel.\n\n#TheDailyShrug #Satire #Minnesota #Weather #Snow"
+  }
+}
