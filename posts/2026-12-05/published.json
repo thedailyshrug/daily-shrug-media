@@ -2,7 +2,8 @@
   "date": "2026-12-05",
   "items": [
     {"item": "reel_1", "type": "reel", "media_id": "17951775012359208", "published_at": "2026-12-05T18:46:01-08:00"},
-    {"item": "carousel", "type": "carousel", "media_id": "18139020436736617", "published_at": "2026-12-05T18:46:01-08:00"}
+    {"item": "carousel", "type": "carousel", "media_id": "18139020436736617", "published_at": "2026-12-05T18:46:01-08:00"},
+    {"item": "reel_2", "type": "reel", "media_id": "18381428098211443", "published_at": "2026-12-05T20:41:00-08:00"}
   ],
-  "pending": [{"item": "reel_2", "type": "reel", "scheduled_for": "2026-12-05T20:46-08:00"}]
+  "pending": []
 }
