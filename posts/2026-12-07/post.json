@@ -1,0 +1,33 @@
+{
+  "date_label": "Monday 7 December",
+  "stories": [
+    {
+      "label": "BUSINESS",
+      "headline": "Two Musk companies fail to agree with each other",
+      "body": "Tesla and SpaceX have ended merger talks after their special committees could not agree on terms, \"including, among other things, with respect to valuation\", Tesla said in a filing, TechCrunch reports. Both companies have the same CEO, Elon Musk. The committees were set up in October to keep him out of the board-level talks. Tesla shares fell about 10%.",
+      "signoff": "The negotiating table is being returned to storage.",
+      "reel_line": "Tesla and SpaceX, both run by Elon Musk, ended merger talks after failing to agree on terms, including valuation.",
+      "share_line": "Send this to someone who argues with themselves."
+    },
+    {
+      "label": "TECH",
+      "headline": "Startup called Anything will soon build nothing",
+      "body": "Anything, a San Francisco startup whose AI built apps from plain-English descriptions, is shutting down its app builder, TechCrunch reports. The editor switches off on 11 December and hosted apps go offline on 4 January. It was valued at $100 million last year and paid $2 million for the Anything.com domain. It says it is heading in \"a new direction\".",
+      "signoff": "Its next product could be anything.",
+      "reel_line": "AI app builder Anything is shutting down a year after a $100M valuation. Its hosted apps go offline on 4 January.",
+      "share_line": "Send this to someone whose startup can do anything."
+    },
+    {
+      "label": "RECORDS",
+      "headline": "Man collects 159,000 copies of the same card",
+      "body": "A Green Bay man has set a Guinness World Record with more than 159,000 copies of one Magic: The Gathering card, Stone Rain, WBAY reports. Volunteers counted and checked them at a local game store on Sunday, and a Guinness adjudicator verified the record. He began after an acquaintance collected 130 and he decided he could do more.",
+      "signoff": "Stone Rain is a common card. Now more so.",
+      "reel_line": "A Green Bay man set a Guinness World Record with more than 159,000 copies of one Magic: The Gathering card."
+    }
+  ],
+  "captions": {
+    "carousel": "Tesla and SpaceX end merger talks (satire).\n\n1. Two Musk companies fail to agree with each other\n2. Startup called Anything will soon build nothing\n3. Man collects 159,000 copies of the same card\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to someone who argues with themselves.\n\n#TheDailyShrug #Satire #News #Tesla #SpaceX",
+    "reel_1": "Two Musk companies fail to agree with each other (satire).\n\nPer TechCrunch: Tesla said in a filing that its merger talks with SpaceX have ended because the two companies' special committees could not agree on terms, including valuation. Elon Musk is CEO of both; the committees were set up in October to keep him out of board-level talks. Tesla shares fell about 10%.\n\nSend this to someone who argues with themselves.\n\n#TheDailyShrug #Satire #Tesla #SpaceX #Business",
+    "reel_2": "Startup called Anything will soon build nothing (satire).\n\nPer TechCrunch: Anything, a San Francisco vibe-coding startup valued at $100 million last year, is shutting down its AI app builder. The editor is disabled on 11 December and hosted apps go offline on 4 January. The company says it is taking Anything in \"a new direction\".\n\nSend this to someone whose startup can do anything.\n\n#TheDailyShrug #Satire #AI #Startups #Tech"
+  }
+}
