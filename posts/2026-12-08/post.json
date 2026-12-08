@@ -1,0 +1,33 @@
+{
+  "date_label": "Tuesday 8 December",
+  "stories": [
+    {
+      "label": "MUSIC",
+      "headline": "Vevo celebrates 17th birthday by closing down",
+      "body": "Vevo, the music video service, said on Tuesday it will wind down operations through early 2027, Music Business Worldwide reports. It launched on 8 December 2009, so the news came 17 years to the day. Its videos have lived on YouTube since it closed its own site and apps in 2018, and they will stay on artists' official YouTube channels.",
+      "signoff": "The party has been moved to YouTube.",
+      "reel_line": "Vevo said on Tuesday, 17 years to the day after it launched, that it will shut down. Its videos stay on YouTube.",
+      "share_line": "Send this to someone who sat through the Vevo logo."
+    },
+    {
+      "label": "WEATHER",
+      "headline": "2026 wins warmest year with three weeks to play",
+      "body": "2026 will be America's warmest year on record \"by far\", weather.com reports. January to November ran more than 4°F above the 20th-century average in the Lower 48, the warmest such stretch in NOAA records back to 1895. Twenty-one states are on a record pace. NOAA's final figures are due on 11 January; the article calls the result \"a foregone conclusion\".",
+      "signoff": "December has been asked to cool it. It has declined.",
+      "reel_line": "January to November 2026 was the warmest such stretch in US records since 1895. The full-year record looks certain.",
+      "share_line": "Send this to someone still wearing shorts in December."
+    },
+    {
+      "label": "AI",
+      "headline": "AI music company agrees AI music shouldn't get paid",
+      "body": "YouTube is removing fully AI-generated tracks from its subscription payouts, though they can still earn ad revenue, Music Business Worldwide reports. Suno, an AI music company valued at $5.4 billion, has backed the change. \"We agree with YouTube's decision,\" its CEO wrote. Suno also plans an optional \"human-authored\" badge.",
+      "signoff": "The songs themselves were not consulted.",
+      "reel_line": "YouTube is cutting fully AI-made songs from subscription payouts. AI music company Suno says it agrees."
+    }
+  ],
+  "captions": {
+    "carousel": "Vevo announces shutdown on its 17th birthday (satire).\n\n1. Vevo celebrates 17th birthday by closing down\n2. 2026 wins warmest year with three weeks to play\n3. AI music company agrees AI music shouldn't get paid\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to someone who sat through the Vevo logo.\n\n#TheDailyShrug #Satire #News #Music #Vevo",
+    "reel_1": "Vevo celebrates 17th birthday by closing down (satire).\n\nPer Music Business Worldwide: Vevo said on Tuesday it will wind down operations, with a phased transition through the first quarter of 2027. It launched on 8 December 2009, 17 years to the day before the announcement. Its videos have been on YouTube since it closed its own site and apps in 2018, and they will stay on artists' official YouTube channels.\n\nSend this to someone who sat through the Vevo logo.\n\n#TheDailyShrug #Satire #Vevo #Music #YouTube",
+    "reel_2": "2026 wins warmest year with three weeks to play (satire).\n\nPer weather.com: January to November 2026 was more than 4°F above the 20th-century average in the Lower 48, the warmest such stretch in NOAA records back to 1895. Twenty-one states are on a record pace, and NOAA's final 2026 figures are due on 11 January.\n\nSend this to someone still wearing shorts in December.\n\n#TheDailyShrug #Satire #Weather #Climate #NOAA"
+  }
+}
