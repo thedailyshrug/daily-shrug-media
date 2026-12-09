@@ -1,0 +1,33 @@
+{
+  "date_label": "Wednesday 9 December",
+  "stories": [
+    {
+      "label": "SCIENCE",
+      "headline": "Horses found to run partly on the fart chemical",
+      "body": "Horses turn sulfur compounds into hydrogen sulfide, the rotten-egg gas, and use it for energy, a Vanderbilt study in Nature Communications finds, The Guardian reports. A duplicated gene, Cars1, helps. Turn down its shorter copy and peak energy output in horse cells falls by 50%. Horses make \"essentially toxic levels\" of the gas, the senior author said.",
+      "signoff": "Stable hands report this explains a great deal.",
+      "reel_line": "Vanderbilt scientists found horses turn sulfur compounds into hydrogen sulfide, the rotten-egg gas, and use it for energy.",
+      "share_line": "Send this to someone who runs on questionable fuel."
+    },
+    {
+      "label": "DELIVERY",
+      "headline": "Amazon's new delivery robot comes with a supervisor",
+      "body": "Amazon is running a \"small-scale field test\" of four-legged, wheeled delivery robots in Austin, Texas, CNBC reports. The robots ride in vans and climb steps to doorsteps, under the close supervision of Amazon Safety Ambassadors, who can control them remotely. Customers who would rather not take part can opt out by contacting customer service.",
+      "signoff": "The supervisor's supervisor has been informed.",
+      "reel_line": "Amazon is testing four-legged delivery robots in Austin. They ride in vans and are closely supervised by staff.",
+      "share_line": "Send this to someone who also needs supervision."
+    },
+    {
+      "label": "SCHOOLS",
+      "headline": "School laptops cost more so AI can have the chips",
+      "body": "Student Chromebooks in Howard County, Maryland, cost more than 50% more than three years ago, or $172 extra per laptop, The Baltimore Sun reports. The cause is \"chipflation\": memory makers are shifting production toward AI data centers, leaving less for everything else, including the laptops students do their homework on.",
+      "signoff": "The AI has offered to do the homework instead.",
+      "reel_line": "Student Chromebooks in one Maryland district cost over 50% more than three years ago as AI data centers take the chips."
+    }
+  ],
+  "captions": {
+    "carousel": "Horses found to run on the fart chemical (satire).\n\n1. Horses found to run partly on the fart chemical\n2. Amazon's new delivery robot comes with a supervisor\n3. School laptops cost more so AI can have the chips\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to someone who runs on questionable fuel.\n\n#TheDailyShrug #Satire #News #Science #Horses",
+    "reel_1": "Horses found to run partly on the fart chemical (satire).\n\nPer The Guardian: a Vanderbilt University study in Nature Communications found horses can turn sulfur compounds into hydrogen sulfide, the rotten-egg gas, and use it to make energy. A duplicated gene, Cars1, helps; reducing the shorter copy's activity cut peak energy output in horse cells by 50%.\n\nSend this to someone who runs on questionable fuel.\n\n#TheDailyShrug #Satire #Horses #Science #Biology",
+    "reel_2": "Amazon's new delivery robot comes with a supervisor (satire).\n\nPer CNBC: Amazon is running a \"small-scale field test\" of four-legged delivery robots, made by Swiss startup Rivr, in Austin, Texas. The robots ride in delivery vans and climb steps to doorsteps under the close supervision of Amazon Safety Ambassadors, who can control them remotely.\n\nSend this to someone who also needs supervision.\n\n#TheDailyShrug #Satire #Amazon #Robots #Tech"
+  }
+}
