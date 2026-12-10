@@ -1,0 +1,33 @@
+{
+  "date_label": "Thursday 10 December",
+  "stories": [
+    {
+      "label": "SCIENCE",
+      "headline": "Scientists confirm the smiley face never needed a nose",
+      "body": "Emoticons work fine without noses, finds a University of Nottingham study of 270 people in Frontiers in Communication. Removing the nose, or turning the face upside down, barely changed what it meant. Tiny changes to the eyes or mouth changed it a lot. \"Generally your nose just sits there,\" the lead author said.",
+      "signoff": "The nose has asked for a second opinion.",
+      "reel_line": "A Nottingham study of 270 people found emoticons mean the same without a nose. The eyes and mouth do the work.",
+      "share_line": "Send this to someone who still types :-)"
+    },
+    {
+      "label": "TOYS",
+      "headline": "AI toy deal produces no AI toys, 18 months in",
+      "body": "Mattel announced a partnership with OpenAI in June 2025 and planned its first AI-powered product by the end of that year. Eighteen months on, it told NBC News it has no AI toys for children in development. Child safety advocates had raised concerns about AI chatbots talking to young children.",
+      "signoff": "The toys have been asked to remain non-speaking.",
+      "reel_line": "Mattel, which teamed up with OpenAI in June 2025, told NBC News it has no AI toys for children in development.",
+      "share_line": "Send this to someone who's been 'working on it' since June."
+    },
+    {
+      "label": "TECH",
+      "headline": "Kids' social media ban turns one; kids still online",
+      "body": "Australia's under-16 social media ban took effect a year ago. In an eSafety Commissioner survey of 1,427 children aged 10 to 15, 42.3% still had an age-restricted account at six months, down from 49.3%. Reported use did not change, Bloomberg reports, and 44.8% of account holders said they were never asked their age.",
+      "signoff": "The children were unavailable for comment. They were online.",
+      "reel_line": "A year into Australia's under-16 social media ban, 42.3% of surveyed 10-to-15-year-olds still had an account."
+    }
+  ],
+  "captions": {
+    "carousel": "Smiley faces don't need noses, study finds (satire).\n\n1. Scientists confirm the smiley face never needed a nose\n2. AI toy deal produces no AI toys, 18 months in\n3. Kids' social media ban turns one; kids still online\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to someone who still types :-)\n\n#TheDailyShrug #Satire #News #Science #Emoticons",
+    "reel_1": "Scientists confirm the smiley face never needed a nose (satire).\n\nPer Frontiers in Communication: a University of Nottingham study of 270 people found that removing the nose from an emoticon, or rotating it, barely changed its meaning, while small changes to the eyes or mouth changed it a lot.\n\nSend this to someone who still types :-)\n\n#TheDailyShrug #Satire #Emoticons #Science #Texting",
+    "reel_2": "AI toy deal produces no AI toys, 18 months in (satire).\n\nPer NBC News: Mattel, which announced a partnership with OpenAI in June 2025, says it currently has no AI toys for children in development. Child safety advocates had raised concerns about AI chatbots talking to young children.\n\nSend this to someone who's been 'working on it' since June.\n\n#TheDailyShrug #Satire #Mattel #AI #Toys"
+  }
+}
