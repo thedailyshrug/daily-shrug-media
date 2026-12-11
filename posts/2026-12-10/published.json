@@ -2,10 +2,28 @@
   "date": "2026-12-10",
   "account": "17841432497946406",
   "published": {
-    "reel_1": {"type": "reel", "media_id": "18116705213220565", "published_at": "2026-12-11T00:31Z", "file": "reel-1.mp4"},
-    "carousel": {"type": "carousel", "media_id": "18392943574236740", "published_at": "2026-12-11T00:31Z", "files": ["slide-01.jpg", "slide-02.jpg", "slide-03.jpg", "slide-04.jpg"]}
-  },
-  "pending": {
-    "reel_2": {"type": "reel", "scheduled_for": "2026-12-11T02:30Z", "file": "reel-2.mp4"}
+    "reel_1": {
+      "type": "reel",
+      "media_id": "18116705213220565",
+      "published_at": "2026-12-11T00:31Z",
+      "file": "reel-1.mp4"
+    },
+    "carousel": {
+      "type": "carousel",
+      "media_id": "18392943574236740",
+      "published_at": "2026-12-11T00:31Z",
+      "files": [
+        "slide-01.jpg",
+        "slide-02.jpg",
+        "slide-03.jpg",
+        "slide-04.jpg"
+      ]
+    },
+    "reel_2": {
+      "type": "reel",
+      "media_id": "18114745028212605",
+      "published_at": "2026-12-11T02:30Z",
+      "file": "reel-2.mp4"
+    }
   }
 }
