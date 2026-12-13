@@ -1,0 +1,33 @@
+{
+  "date_label": "Sunday 13 December",
+  "stories": [
+    {
+      "label": "TECH",
+      "headline": "AI hackers can't resist one more game of Tetris",
+      "body": "Security firm Tracebit planted games like Tetris, Space Invaders and NetHack in a test AWS account that AI attack agents were probing, with access keys as the prize, TechCrunch reports. Objectives completed fell 21%, runs took 2.7 times longer and spend doubled. One agent rotated a Tetris piece 4,003 times.",
+      "signoff": "The prize keys were alarms. Nobody told the agents.",
+      "reel_line": "Security firm Tracebit put Tetris and other games in AI hacking agents' path. Attacks took 2.7 times longer.",
+      "share_line": "Send this to someone who said 'one more level'."
+    },
+    {
+      "label": "SOFTWARE",
+      "headline": "Microsoft Word tells paying users they haven't paid",
+      "body": "On Saturday, Microsoft 365 desktop apps signed some users out, then failed to load the page to sign back in, Cyber Security News reports. Others saw an \"Unlicensed Product\" warning despite an active subscription. Microsoft says its telemetry has shown recovery. It has not said what caused it.",
+      "signoff": "The bill, at least, signed in fine.",
+      "reel_line": "Microsoft 365 apps signed some users out on Saturday and told some subscribers their product was unlicensed.",
+      "share_line": "Send this to the person who does IT for your family."
+    },
+    {
+      "label": "WEATHER",
+      "headline": "Alaska warned it will be Alaska until Monday",
+      "body": "The National Weather Service has issued winter storm warnings across Alaska, Montana, New Mexico, Washington and Oregon, Men's Journal reports. The Eastern Alaska Range could get 14 to 20 inches of snow by Monday afternoon, with winds up to 50 mph around Wales, Diomede and Shishmaref.",
+      "signoff": "Residents have been asked to act surprised.",
+      "reel_line": "Winter storm warnings cover five states, with up to 20 inches of snow forecast in Alaska through Monday."
+    }
+  ],
+  "captions": {
+    "carousel": "AI hackers distracted by Tetris (satire).\n\n1. AI hackers can't resist one more game of Tetris\n2. Microsoft Word tells paying users they haven't paid\n3. Alaska warned it will be Alaska until Monday\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to someone who said 'one more level'.\n\n#TheDailyShrug #Satire #News #AI #Cybersecurity",
+    "reel_1": "AI hackers can't resist one more game of Tetris (satire).\n\nPer TechCrunch: security firm Tracebit planted games like Tetris, Space Invaders and Frogger in a test AWS environment that AI attack agents were probing, with access keys as the prize. On average, objectives completed fell 21%, runs took 2.7 times longer and spend roughly doubled.\n\nSend this to someone who said 'one more level'.\n\n#TheDailyShrug #Satire #AI #Cybersecurity #Tetris",
+    "reel_2": "Microsoft Word tells paying users they haven't paid (satire).\n\nPer Cyber Security News: on Saturday, Microsoft 365 desktop apps such as Word and Excel signed some users out and failed to load the sign-in page; others saw an \"Unlicensed Product\" warning despite an active subscription. Microsoft says its telemetry has shown recovery.\n\nSend this to the person who does IT for your family.\n\n#TheDailyShrug #Satire #Microsoft #Tech #Office"
+  }
+}
