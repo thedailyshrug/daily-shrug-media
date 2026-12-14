@@ -1,0 +1,33 @@
+{
+  "date_label": "Monday 14 December",
+  "stories": [
+    {
+      "label": "SCIENCE",
+      "headline": "Sheep will follow a drone anywhere, if it brings snacks",
+      "body": "Swansea University researchers taught a flock of 20 sheep to follow a small drone to food. The sheep reliably picked the trough it flew over. Asked to follow it on to a second trough, they managed at first, then faltered as the task got more complicated. The team says it could one day help farmers.",
+      "signoff": "The sheep have asked for the drone's working hours.",
+      "reel_line": "Swansea University researchers trained 20 sheep to follow a small drone to food. They reliably found the right trough.",
+      "share_line": "Send this to someone who'd follow anyone with snacks."
+    },
+    {
+      "label": "TECH",
+      "headline": "Instagram breaks; users go to another website to say so",
+      "body": "Instagram, Facebook and WhatsApp stopped working for many users worldwide overnight. Downdetector logged more than 180,000 Instagram reports in the US, CNBC counted. Meta blamed a \"technical issue\", said it was resolved and apologised for any inconvenience. It has not said what the issue was.",
+      "signoff": "This post also apologises for any inconvenience.",
+      "reel_line": "Instagram, Facebook and WhatsApp went down worldwide overnight. Meta blamed a \"technical issue\".",
+      "share_line": "Send this to someone who refreshed it 40 times."
+    },
+    {
+      "label": "CLOUD",
+      "headline": "Microsoft cloud stalls; agent cites memory problems",
+      "body": "A Microsoft Azure Storage outage disrupted services for more than 11 hours from Sunday, IT Pro reports, hitting Azure SQL Database, Cosmos DB and backups. Microsoft found \"indications of memory corruption within the agent\", a piece of software called RDAgent. It saw no evidence of a cyberattack.",
+      "signoff": "The agent says it doesn't recall any of this.",
+      "reel_line": "A Microsoft Azure outage lasted more than 11 hours. Microsoft found memory corruption in a software agent."
+    }
+  ],
+  "captions": {
+    "carousel": "Sheep learn to follow a drone to food (satire).\n\n1. Sheep will follow a drone anywhere, if it brings snacks\n2. Instagram breaks; users go to another website to say so\n3. Microsoft cloud stalls; agent cites memory problems\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to someone who'd follow anyone with snacks.\n\n#TheDailyShrug #Satire #News #Sheep #Science",
+    "reel_1": "Sheep will follow a drone anywhere, if it brings snacks (satire).\n\nPer Swansea University: researchers trained a flock of 20 sheep to follow a small drone to food. The sheep reliably chose the trough the drone flew over; performance dropped as the task got more complex. The study is published in Ecology and Evolution.\n\nSend this to someone who'd follow anyone with snacks.\n\n#TheDailyShrug #Satire #Sheep #Drones #Science",
+    "reel_2": "Instagram breaks; users go to another website to say so (satire).\n\nPer ABC News and Quartz: Instagram, Facebook and WhatsApp went down for many users worldwide overnight. Downdetector logged more than 180,000 Instagram reports in the US, according to CNBC. Meta blamed a \"technical issue\" and apologised for any inconvenience.\n\nSend this to someone who refreshed it 40 times.\n\n#TheDailyShrug #Satire #Instagram #Meta #Tech"
+  }
+}
