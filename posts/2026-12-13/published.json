@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "items": [
-    {"item": "reel_1", "type": "reel", "media_id": "17909944215354605", "published_at": "2026-12-13T16:30:40-08:00"},
-    {"item": "carousel", "type": "carousel", "media_id": null, "status": "unconfirmed", "error": "Instagram: Application request limit reached (rate limit). On 11 Dec the same error still posted the carousel; do not retry without checking the account.", "attempted_at": "2026-12-13T16:31:00-08:00"}
+    {"item": "reel_1", "type": "reel", "media_id": "17909944215354605", "published_at": "2026-12-14T00:32:01Z"},
+    {"item": "carousel", "type": "carousel", "media_id": "18096332897202089", "published_at": "2026-12-14T00:32:45Z", "note": "publish call returned a rate-limit error, but the post went up (confirmed via Windsor read)"}
   ]
 }
