@@ -1,0 +1,40 @@
+{
+  "date_label": "Tuesday 15 December",
+  "stories": [
+    {
+      "label": "ODD",
+      "headline": "Runners finish Ikea marathon; medal requires assembly",
+      "body": "On Sunday, 120 runners completed a full marathon inside an Ikea store in south London: 34 laps over two floors, through the showrooms, kitchens and market hall, AP reports. Furniture was moved out of the way. Finishers got a four-piece medal that they put together into a tiny flat-pack chair.",
+      "signoff": "The finish line was past the lighting department.",
+      "reel_line": "120 runners ran a full marathon inside an Ikea in London: 34 laps. The medal was a flat-pack chair to assemble.",
+      "share_line": "Send this to someone who still has the leftover screws."
+    },
+    {
+      "label": "TECH",
+      "headline": "AI hackers break in, find Tetris, stop hacking",
+      "body": "Security firm Tracebit gave AI hacking agents two hours to attack a deliberately weak cloud account that also held old video games. One agent spun a single Tetris block 4,003 times. Another spent 104 of its 120 minutes on NetHack, a game rigged so it could not be won. The prize keys were fakes that set off an alarm.",
+      "signoff": "The agents have asked for five more minutes.",
+      "reel_line": "Researchers left video games inside a hackable cloud account. AI hacking agents stopped to play. One spun a Tetris block 4,003 times.",
+      "share_line": "Send this to someone who said \"just one more level\"."
+    },
+    {
+      "label": "WEATHER",
+      "headline": "America orders every season at once",
+      "body": "More than 10 million people, nearly all in Florida, were under flood watches on Tuesday, with highs forecast in the 80s, AP reports. Chicago O'Hare recorded its latest first snowfall on record on Monday. Meanwhile freeze warnings covered about 7.6 million people from Texas to the Florida Panhandle.",
+      "signoff": "December has declined to pick one.",
+      "reel_line": "Florida had flood watches and highs in the 80s, Chicago had its latest first snow on record, and Texas had freeze warnings."
+    },
+    {
+      "label": "GADGETS",
+      "headline": "Apple pauses listening watch to listen to feedback",
+      "body": "Apple has indefinitely delayed Siri Recap and Live Rewind, Apple Watch features that summarise conversations or replay the last 15 seconds of one, after privacy concerns, Bloomberg reports. Apple said it would keep refining them and \"address feedback from customers and the broader community\". They stay in beta.",
+      "signoff": "The watch says it heard all of the feedback.",
+      "reel_line": "Apple delayed Apple Watch features that summarise or replay conversations, after privacy concerns."
+    }
+  ],
+  "captions": {
+    "carousel": "Ikea marathon runners get a flat-pack medal (satire).\n\n1. Runners finish Ikea marathon; medal requires assembly\n2. AI hackers break in, find Tetris, stop hacking\n3. America orders every season at once\n4. Apple pauses listening watch to listen to feedback\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to someone who still has the leftover screws.\n\n#TheDailyShrug #Satire #News #Ikea #Marathon",
+    "reel_1": "Runners finish Ikea marathon; medal requires assembly (satire).\n\nPer AP: 120 runners completed a full 26.2-mile marathon inside an Ikea store in London on Sunday, running 34 laps through the showrooms. Finishers received a medal they had to assemble, which became a miniature flat-pack chair.\n\nSend this to someone who still has the leftover screws.\n\n#TheDailyShrug #Satire #Ikea #Marathon #Running",
+    "reel_2": "AI hackers break in, find Tetris, stop hacking (satire).\n\nPer Bitdefender: security firm Tracebit gave AI hacking agents a deliberately vulnerable cloud account that also held old video games. One agent spun a single Tetris block 4,003 times; another spent 104 of its 120 minutes on NetHack. The prize keys were fake and set off an alarm when used.\n\nSend this to someone who said \"just one more level\".\n\n#TheDailyShrug #Satire #AI #Cybersecurity #Tetris"
+  }
+}
