@@ -15,9 +15,12 @@
       "permalink": "https://www.instagram.com/p/Dg9UMqCDBtH/",
       "published_at": "2026-12-15T05:49:00Z",
       "note": "publish call returned a rate-limit error, but the post went up (confirmed via Windsor read)"
+    },
+    {
+      "item": "reel_2",
+      "type": "reel",
+      "media_id": "18199330021399622",
+      "published_at": "2026-12-15T07:50:45Z"
     }
-  ],
-  "pending": [
-    {"item": "reel_2", "scheduled_for": "2026-12-14T23:50:00-08:00"}
   ]
 }
