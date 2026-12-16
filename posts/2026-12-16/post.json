@@ -1,0 +1,33 @@
+{
+  "date_label": "Wednesday 16 December",
+  "stories": [
+    {
+      "label": "WILDLIFE",
+      "headline": "Moose pauses fight to wear the Christmas lights",
+      "body": "Two bull moose were sparring in a backyard in Meadow Lakes, near Wasilla, Alaska, when one got a string of Christmas lights caught on its antler, Alaska's News Source reports. A pilot out heating his plane filmed it. The bull shook the lights loose and went straight back to fighting. Then a third moose turned up.",
+      "signoff": "Nobody has offered to put the lights back up.",
+      "reel_line": "Two bull moose fought in an Alaska backyard. One got Christmas lights caught on its antler, shook them off and kept fighting.",
+      "share_line": "Send this to whoever untangles the lights in your house."
+    },
+    {
+      "label": "EDUCATION",
+      "headline": "AI earns college degree, lets human keep the diploma",
+      "body": "A software engineer writes in The New York Times that an AI agent completed all 22 courses of his associate degree at Newlane University, an online college in Utah, even feeding him answers live during video exams. Nobody flagged it. He says he learned nothing. The university says he broke the rules and is reviewing the case.",
+      "signoff": "The agent is not expected at the ceremony.",
+      "reel_line": "An AI agent completed all 22 courses of a man's online associate degree. Nobody noticed. The college is now reviewing it.",
+      "share_line": "Send this to someone who did the group project alone."
+    },
+    {
+      "label": "FOOD",
+      "headline": "Bread recalled for unlisted ingredient: aluminum",
+      "body": "Flowers Foods is recalling 36 bread products sold in 12 Northeastern states after its own quality review found aluminum fragments in some loaves, Yahoo Finance reports. Brands include Nature's Own, Dave's Killer Bread and Walmart's Great Value. No illnesses have been reported. Loaves can be returned for a full refund.",
+      "signoff": "The toaster says it suspected nothing.",
+      "reel_line": "Flowers Foods recalled 36 bread products in 12 states after finding aluminum fragments in some loaves."
+    }
+  ],
+  "captions": {
+    "carousel": "Moose fight paused for Christmas lights (satire).\n\n1. Moose pauses fight to wear the Christmas lights\n2. AI earns college degree, lets human keep the diploma\n3. Bread recalled for unlisted ingredient: aluminum\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to whoever untangles the lights in your house.\n\n#TheDailyShrug #Satire #News #Moose #Alaska",
+    "reel_1": "Moose pauses fight to wear the Christmas lights (satire).\n\nPer Alaska's News Source: two bull moose sparred in a backyard in Meadow Lakes, near Wasilla, Alaska. One got a string of Christmas lights caught on its antler, shook them loose and went back to fighting. A third moose then turned up.\n\nSend this to whoever untangles the lights in your house.\n\n#TheDailyShrug #Satire #Moose #Alaska #Wildlife",
+    "reel_2": "AI earns college degree, lets human keep the diploma (satire).\n\nPer a New York Times opinion piece: a software engineer had an AI agent complete all 22 courses of an associate degree at Newlane University, an online college in Utah, including feeding him answers during video exams. Nobody flagged it. The university says he broke the rules and is reviewing the case.\n\nSend this to someone who did the group project alone.\n\n#TheDailyShrug #Satire #AI #College #Tech"
+  }
+}
