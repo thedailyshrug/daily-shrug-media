@@ -1,0 +1,40 @@
+{
+  "date_label": "Thursday 17 December",
+  "stories": [
+    {
+      "label": "TECH",
+      "headline": "AI won't guess your PIN unless you say it isn't one",
+      "body": "Viral posts claim OpenAI's new GPT-6.3 Astra can guess a phone PIN from video of someone's thumb. The Verge tested it. The model refused to help with someone's private access code. The reporter said it wasn't one. The model then tried, and did no better than a random guess.",
+      "signoff": "Your 1234 is as safe as it ever was.",
+      "reel_line": "The Verge asked GPT-6.3 Astra to guess a PIN from video. It refused, then tried once told it wasn't a PIN.",
+      "share_line": "Send this to someone whose PIN is their birthday."
+    },
+    {
+      "label": "SCIENCE",
+      "headline": "Shrew caught in 2012 officially exists as of Monday",
+      "body": "A shrew lighter than a nickel, first caught in Colorado's San Juan Mountains in 2012, was named a new species this week in the Journal of Mammalogy, USA Today and CNN report. It is the first new US land mammal from fresh specimens since a pocket mouse in 1938. Its name comes from the Ute word for tiny.",
+      "signoff": "The shrew has not been told.",
+      "reel_line": "A shrew first caught in Colorado in 2012 was named a new species this week: the first new US land mammal since 1938.",
+      "share_line": "Send this to someone who takes 14 years to reply."
+    },
+    {
+      "label": "TRAVEL",
+      "headline": "Airports ask to pause border checks when queues get long",
+      "body": "Europe's airports and airlines warned today that waits at the EU's new Entry/Exit System routinely pass 60 to 90 minutes and top three hours in places, Gulf Business reports. With almost 25,000 flights a day over the holidays, they want more staff, better IT and the option to partly suspend the checks when queues get too long.",
+      "signoff": "The queue has been asked to wait.",
+      "reel_line": "European airports say waits at the EU's new border check system pass three hours in places."
+    },
+    {
+      "label": "WEATHER",
+      "headline": "Santa takes paddle board as lake puts off freezing",
+      "body": "Santa was photographed paddle boarding across South Pelican Lake in Crow Wing County, Minnesota, during a rare stretch of open water in December, Valley News Live reports. Colder temperatures are now settling in, and the lake is expected to freeze over for the season.",
+      "signoff": "The reindeer remain on standby.",
+      "reel_line": "Santa was seen paddle boarding on a Minnesota lake still unfrozen in mid-December."
+    }
+  ],
+  "captions": {
+    "carousel": "AI refuses to guess a PIN until told it isn't one (satire).\n\n1. AI won't guess your PIN unless you say it isn't one\n2. Shrew caught in 2012 officially exists as of Monday\n3. Airports ask to pause border checks when queues get long\n4. Santa takes paddle board as lake puts off freezing\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to someone whose PIN is their birthday.\n\n#TheDailyShrug #Satire #News #AI #Tech",
+    "reel_1": "AI won't guess your PIN unless you say it isn't one (satire).\n\nPer The Verge: viral posts claim OpenAI's GPT-6.3 Astra can guess phone PINs from video of thumb movements. In The Verge's own test, the model first refused to help with someone's private access code, then tried after being told it wasn't one, and did no better than an essentially random guess.\n\nSend this to someone whose PIN is their birthday.\n\n#TheDailyShrug #Satire #AI #OpenAI #Tech",
+    "reel_2": "Shrew caught in 2012 officially exists as of Monday (satire).\n\nPer USA Today and CNN: a shrew first collected in Colorado's San Juan Mountains in 2012 was described as a new species, Sorex miipuvuchi, in the Journal of Mammalogy on Monday. It weighs less than a nickel and is the first new US land mammal from newly collected specimens since a pocket mouse in 1938. Its name comes from the Ute word for tiny.\n\nSend this to someone who takes 14 years to reply.\n\n#TheDailyShrug #Satire #Science #Wildlife #Colorado"
+  }
+}
