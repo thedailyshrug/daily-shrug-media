@@ -1,0 +1,5 @@
+{
+  "reel_1": {"type": "reel", "media_id": "18231341158337552", "published_at": "2026-12-17T16:30:00-08:00"},
+  "carousel": {"type": "carousel", "media_id": null, "status": "failed", "error": "Instagram: Application request limit reached (rate limit). Not retried; awaiting approval.", "attempted_at": "2026-12-17T16:31:00-08:00"},
+  "reel_2": {"type": "reel", "status": "scheduled", "scheduled_for": "2026-12-17T18:30:00-08:00"}
+}
