@@ -1,0 +1,33 @@
+{
+  "date_label": "Sunday 20 December",
+  "stories": [
+    {
+      "label": "WEATHER",
+      "headline": "Storm picks the busiest flying day of the year",
+      "body": "A winter storm is forecast to cross the US this week, with snow in the Upper Midwest and heavy rain and wind in the East on Wednesday. The FAA expects more than 49,000 flights that day, its peak of the season. AAA says over 121 million people will travel at least 50 miles from home between 23 December and 3 January.",
+      "signoff": "The storm has not said where it is spending Christmas.",
+      "reel_line": "A big storm is forecast to hit the eastern US on Wednesday, when the FAA expects more than 49,000 flights.",
+      "share_line": "Send this to someone flying on Wednesday."
+    },
+    {
+      "label": "SCIENCE",
+      "headline": "Penguins find warming Antarctic island suddenly desirable",
+      "body": "Twenty years ago, penguins did not nest on Galindez Island, home to Ukraine's Vernadsky Antarctic station. They began nesting there as the climate warmed, and about 8,000 now live on the island. Researchers report 16 chicks so far at a 100-nest monitoring site, with a full count due in January.",
+      "signoff": "Property prices have not yet been published.",
+      "reel_line": "Penguins didn't nest on Antarctica's Galindez Island 20 years ago. As it warmed, they moved in. Now: about 8,000.",
+      "share_line": "Send this to someone who moved somewhere 'up and coming'."
+    },
+    {
+      "label": "FOOD",
+      "headline": "AI discovers vegetables",
+      "body": "UC Davis researchers trained an AI on 135,491 meals reported by US adults and let it swap one to three ingredients. The swaps improved nutrition by about 10% and cut estimated costs by 22% to 34%. Its most frequent ideas: add vegetables and legumes, and drop processed or salty ingredients. It has not yet been tested on real people.",
+      "signoff": "Grandmothers everywhere are said to be unsurprised.",
+      "reel_line": "An AI trained on 135,491 US meals found swapping up to three ingredients made them healthier and cheaper."
+    }
+  ],
+  "captions": {
+    "carousel": "Christmas storm hits the busiest flying day (satire).\n\n1. Storm picks the busiest flying day of the year\n2. Penguins find warming Antarctic island suddenly desirable\n3. AI discovers vegetables\n\nSatire: the jokes are ours, the facts are from today's news.\n\nSend this to someone flying on Wednesday.\n\n#TheDailyShrug #Satire #News #Weather #Penguins",
+    "reel_1": "Storm picks the busiest flying day of the year (satire).\n\nPer Al Jazeera: a winter storm is forecast to sweep the US this week, reaching the East on Wednesday, 23 December, the peak travel day, when the FAA expects more than 49,000 flights. AAA says more than 121 million people will travel at least 50 miles from home between 23 December and 3 January.\n\nSend this to someone flying on Wednesday.\n\n#TheDailyShrug #Satire #Weather #ChristmasTravel #Storm",
+    "reel_2": "Penguins find warming Antarctic island suddenly desirable (satire).\n\nPer UNN, citing Ukraine's National Antarctic Scientific Center: penguins did not nest on Galindez Island, home to the Vernadsky station, 20 years ago. They began nesting there as the climate warmed; about 8,000 now live on the island, and researchers have counted 16 chicks so far at a 100-nest monitoring site.\n\nSend this to someone who moved somewhere 'up and coming'.\n\n#TheDailyShrug #Satire #Penguins #Antarctica #Science"
+  }
+}
