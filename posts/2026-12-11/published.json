@@ -10,10 +10,10 @@
     {
       "item": "carousel",
       "type": "carousel",
-      "media_id": null,
-      "status": "failed",
-      "error": "Instagram: Application request limit reached (rate limit)",
-      "attempted_at": "2026-12-11T16:31:00-08:00"
+      "media_id": "17946526359099107",
+      "permalink": "https://www.instagram.com/p/Dg1Bns6ih6F/",
+      "published_at": "2026-12-12T00:33:19Z",
+      "note": "publish call returned a rate-limit error, but the post went up (confirmed via Windsor read on 2026-12-21). Do not republish."
     },
     {
       "item": "reel_2",

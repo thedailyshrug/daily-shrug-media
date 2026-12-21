@@ -6,11 +6,12 @@ Usage:
   python3 render/reel.py posts/YYYY-MM-DD/post.json             # digest Reel of all stories
   add --music path/to/track.(wav|mp3|m4a) to use a track instead of the generated bed.
 
-Single-story Reel (~14 s) writes reel-N.mp4 and reel-N-cover.jpg:
+Single-story Reel (~8 s, changed 21 Dec 2026 so viewers reach the share card) writes
+reel-N.mp4 and reel-N-cover.jpg:
   0.0 s  the headline, large, with its label (no title card: frame 0 is the hook)
-  +2.6 s the facts (reel_line) appear under it
-  +5.2 s the sign-off appears
-  then a short end card: the share line, "Satire", @the.daily.shrug
+  +1.7 s the facts (reel_line) and the sign-off appear together under it
+  +5.4 s end card: the share line and a follow prompt ("Follow @the.daily.shrug
+         for one shrug a day."), with "Satire" in the header
 The layout never moves between steps, so each step reads as text appearing. A slow
 push-in runs from frame 0. The cover is frame 0 (the headline).
 
@@ -85,7 +86,7 @@ def end_card(share: str) -> str:
 <div class="stack" style="gap:52px;margin-top:220px;align-items:flex-start">
 <div class="circle" style="width:180px;height:180px">{R.SHRUG.format(w=135, h=112, s=7)}</div>
 <h2 class="serif" style="margin:0;font-size:96px;line-height:1.06">{e(share)}</h2>
-<p style="margin:0;font-size:40px;line-height:1.4;color:#333">Satire, daily. <b style="color:{R.INK}">@the.daily.shrug</b></p></div>"""
+<p style="margin:0;font-size:44px;line-height:1.4;color:#333">Follow <b style="color:{R.INK}">@the.daily.shrug</b><br>for one shrug a day.</p></div>"""
     )
 
 
@@ -166,8 +167,8 @@ def main() -> None:
             sys.exit(f"--story must be 1..{len(stories)}")
         s = stories[a.story - 1]
         label = s["label"].upper()
-        shots = [(story(label, s, 1), 2.6), (story(label, s, 2), 2.6), (story(label, s, 3), 4.6),
-                 (end_card(s.get("share_line") or DEFAULT_SHARE), 2.6)]
+        shots = [(story(label, s, 1), 1.7), (story(label, s, 3), 3.7),
+                 (end_card(s.get("share_line") or DEFAULT_SHARE), 2.3)]
         out, cover = out_dir / f"reel-{a.story}.mp4", out_dir / f"reel-{a.story}-cover.jpg"
     else:
         shots = []
