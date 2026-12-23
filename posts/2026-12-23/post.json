@@ -1,0 +1,25 @@
+{
+  "date_label": "Wednesday 23 December",
+  "stories": [
+    {
+      "label": "TECH",
+      "headline": "AI team checks its star signs, finds no Aquarius",
+      "body": "A creative team at OpenAI hired an astrologer to analyze its team dynamics based on everyone's sun signs, Business Insider reports. The report noted the team had no Aquarius suns and suggested more fire energy, such as candles or a campfire offsite. Other practitioners say they work with staff at Meta and Salesforce.",
+      "signoff": "Mercury has not been asked to sign an NDA.",
+      "reel_line": "Per Business Insider, a team at OpenAI hired an astrologer to analyze its dynamics by sun sign.",
+      "share_line": "Send this to the Aquarius your team is missing."
+    },
+    {
+      "label": "ROBOTS",
+      "headline": "It takes 400 robots to load the dishwasher",
+      "body": "Figure AI has opened The Loop, a facility where 400 humanoid robots practise household chores such as washing dishes and loading dishwashers at home-style kitchen stations. Every five minutes the robots upload their successes and failures, which are used to fine-tune the models sent back to all of them.",
+      "signoff": "The cutlery basket remains undefeated.",
+      "reel_line": "Figure AI has 400 humanoid robots practising loading dishwashers, sharing what they learn every 5 minutes.",
+      "share_line": "Send this to whoever loads it wrong at home."
+    }
+  ],
+  "captions": {
+    "reel_1": "AI team checks its star signs, finds no Aquarius (satire).\n\nPer Business Insider: a creative team at OpenAI hired an astrologer to analyze its team dynamics based on everyone's sun signs. The report noted the team had no Aquarius suns and suggested more fire energy. Other astrologers, psychics and intuitive coaches say they have clients at Meta and Salesforce.\n\nSend this to the Aquarius your team is missing.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #AI #Astrology #Tech",
+    "reel_2": "It takes 400 robots to load the dishwasher (satire).\n\nPer Interesting Engineering: Figure AI has opened The Loop, a facility where 400 humanoid robots practise household chores such as washing dishes and loading dishwashers. The robots upload their successes and failures every five minutes, and the data is used to fine-tune the models sent back to them.\n\nSend this to whoever loads it wrong at home.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #Robots #AI #Tech"
+  }
+}
