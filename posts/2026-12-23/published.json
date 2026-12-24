@@ -1,6 +1,8 @@
 {
   "date": "2026-12-23",
   "items": [
-    {"item": "reel_1", "type": "reel", "media_id": "17885509059543558", "published_at": "2026-12-23T16:30:50-08:00"}
+    {"item": "reel_1", "type": "reel", "media_id": "17885509059543558", "published_at": "2026-12-23T16:30:50-08:00"},
+    {"item": "reel_2", "type": "reel", "media_id": "18007274501800765", "published_at": "2026-12-23T18:30:45-08:00"},
+    {"item": "carousel", "type": "carousel", "media_id": null, "status": "not published: daily carousels dropped 21 Dec"}
   ]
 }
