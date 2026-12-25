@@ -1,0 +1,25 @@
+{
+  "date_label": "Friday 25 December",
+  "stories": [
+    {
+      "label": "CARS",
+      "headline": "Car with no steering wheel gets a 2 mph joystick",
+      "body": "Tesla delivered its first Cybercab to a private buyer in Austin on Wednesday, InsideEVs reports. The $29,990 two-seater has no steering wheel or pedals and needs a $299-a-month subscription to drive. Its only manual control is a touchscreen joystick, limited to 2 mph.",
+      "signoff": "Overtaking is by appointment.",
+      "reel_line": "Per InsideEVs: no steering wheel, no pedals. The only manual control is a touchscreen joystick, max 2 mph.",
+      "share_line": "Send this to the slowest driver you know."
+    },
+    {
+      "label": "MARKETS",
+      "headline": "Wall Street decides the answer to AI hackers is paper",
+      "body": "Xerox shares more than doubled in four sessions, Reuters reports, after the WSJ said some executives are having staff print critical records in case of an AI-powered cyberattack. Kodak is up about 43% since saying it will make microfilm again, after 15 years.",
+      "signoff": "The fax machine has not been told yet.",
+      "reel_line": "Per Reuters: Xerox shares more than doubled in four days on bets firms will print records to dodge AI hacks.",
+      "share_line": "Send this to whoever guards the office printer."
+    }
+  ],
+  "captions": {
+    "reel_1": "Car with no steering wheel gets a 2 mph joystick (satire).\n\nPer InsideEVs: Tesla delivered its first Cybercab to a private buyer in Austin on Wednesday. The $29,990 two-seater has no steering wheel or pedals and needs a $299-a-month subscription to drive. Its only manual mode is a touchscreen joystick limited to 2 mph, which Tesla says isn't meant for public roads.\n\nSend this to the slowest driver you know.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #Tesla #Cybercab #SelfDriving",
+    "reel_2": "Wall Street decides the answer to AI hackers is paper (satire).\n\nPer Reuters: Xerox shares more than doubled over four sessions after The Wall Street Journal reported that some executives are having staff print critical information in case of an AI-powered cyberattack. Kodak is up about 43% since announcing a return to microfilm after 15 years.\n\nSend this to whoever guards the office printer.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #Xerox #Cybersecurity #AI"
+  }
+}
