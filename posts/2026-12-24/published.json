@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {"item": "reel_1", "type": "reel", "media_id": "18082433651455597", "published_at": "2026-12-24T16:30:40-08:00"},
+    {"item": "reel_2", "type": "reel", "media_id": null, "status": "scheduled 18:30"},
+    {"item": "carousel", "type": "carousel", "media_id": null, "status": "not published: daily carousels dropped 21 Dec"}
+  ]
+}
