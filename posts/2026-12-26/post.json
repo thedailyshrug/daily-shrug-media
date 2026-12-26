@@ -1,0 +1,25 @@
+{
+  "date_label": "Saturday 26 December",
+  "stories": [
+    {
+      "label": "INFLUENCERS",
+      "headline": "Two free hotel nights now cost six Reels",
+      "body": "Brand deals are up but pay is down for many influencers, The Cut reports via TechCrunch. One beauty creator got twice as many partnerships in 2026 as in 2023 and earned half as much. A travel creator says hotels now offer two free nights and expect six Reels, 50 raw clips and a ten-slide carousel.",
+      "signoff": "Checkout is at 11. The edit is due at 10.",
+      "reel_line": "Per TechCrunch: some hotels now offer influencers two free nights for six Reels, 50 clips and a carousel.",
+      "share_line": "Send this to the friend who films every breakfast."
+    },
+    {
+      "label": "SCIENCE",
+      "headline": "Nature unavailable until further notice",
+      "body": "Nature, SpringerLink and BMC have been offline since Christmas Eve, The Next Web reports. Publisher Springer Nature shut some systems itself after a cybersecurity incident and has not said when they will return. It says there is no evidence customer data was affected. A submission system used by over 1,000 journals is also down.",
+      "signoff": "Trees remain open to the public.",
+      "reel_line": "Per The Next Web: the science journal Nature has been offline since Christmas Eve after a cybersecurity incident.",
+      "share_line": "Send this to someone who needs to go outside."
+    }
+  ],
+  "captions": {
+    "reel_1": "Two free hotel nights now cost six Reels (satire).\n\nPer TechCrunch, citing The Cut: influencer budgets are rising, but many creators are earning less. One beauty creator got twice as many brand partnerships in 2026 as in 2023 for half the money. A travel creator says hotels that once covered the whole trip now offer two free nights and expect six Reels, 50 raw clips and a ten-slide carousel, reimbursing flights only if the content is deemed \"valuable\".\n\nSend this to the friend who films every breakfast.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #Influencers #CreatorEconomy #Travel",
+    "reel_2": "Nature unavailable until further notice (satire).\n\nPer The Next Web: Nature, SpringerLink and BMC have been offline since Christmas Eve. Publisher Springer Nature says it shut some systems itself after a cybersecurity incident, has not said when they will return, and says there is no evidence customer data was affected. A submission system used by more than 1,000 journals is also down.\n\nSend this to someone who needs to go outside.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #Science #Cybersecurity #Nature"
+  }
+}
