@@ -6,11 +6,13 @@ Usage:
   python3 render/reel.py posts/YYYY-MM-DD/post.json             # digest Reel of all stories
   add --music path/to/track.(wav|mp3|m4a) to use a track instead of the generated bed.
 
-Single-story Reel (~8 s, changed 21 Dec 2026 so viewers reach the share card) writes
+Single-story Reel (~6.8 s; changed 27 Dec 2026: average watch is ~4 s, so the follow
+prompt is on screen from frame 0 and the end card comes earlier) writes
 reel-N.mp4 and reel-N-cover.jpg:
-  0.0 s  the headline, large, with its label (no title card: frame 0 is the hook)
-  +1.7 s the facts (reel_line) and the sign-off appear together under it
-  +5.4 s end card: the share line and a follow prompt ("Follow @the.daily.shrug
+  0.0 s  the headline, large, with its label (no title card: frame 0 is the hook),
+         plus a small footer on every story frame: "Follow @the.daily.shrug · one shrug a day"
+  +1.5 s the facts (reel_line) and the sign-off appear together under it
+  +4.5 s end card: the share line and a follow prompt ("Follow @the.daily.shrug
          for one shrug a day."), with "Satire" in the header
 The layout never moves between steps, so each step reads as text appearing. A slow
 push-in runs from frame 0. The cover is frame 0 (the headline).
@@ -63,6 +65,10 @@ def header() -> str:
 <span style="font-size:26px;font-weight:700;letter-spacing:0.12em;color:#555">SATIRE</span></div>"""
 
 
+def footer() -> str:
+    return f"""<div class="tag" style="bottom:470px;justify-content:flex-start;font-size:32px;color:#555">Follow&nbsp;<b style="color:{R.INK}">@the.daily.shrug</b>&nbsp;· one shrug a day</div>"""
+
+
 def story(label: str, s: dict, step: int) -> str:
     """step 1: label + headline; 2: + facts; 3: + sign-off. Hidden parts keep their space."""
     facts = s.get("reel_line") or s["body"]
@@ -76,7 +82,8 @@ def story(label: str, s: dict, step: int) -> str:
 <h2 class="serif" style="margin:0;font-size:{px}px;line-height:1.03">{e(s['headline'])}</h2>
 <p class="{h2.strip()}" style="margin:0;font-size:44px;line-height:1.4;color:#333">{e(facts)}</p>
 <div class="{h3.strip()}" style="height:2px;background:{R.INK}"></div>
-<div class="serif{h3}" style="font-style:italic;font-size:62px;line-height:1.15;color:{R.RED}">{e(s['signoff'])}</div></div>"""
+<div class="serif{h3}" style="font-style:italic;font-size:62px;line-height:1.15;color:{R.RED}">{e(s['signoff'])}</div></div>
+{footer()}"""
     )
 
 
@@ -167,8 +174,8 @@ def main() -> None:
             sys.exit(f"--story must be 1..{len(stories)}")
         s = stories[a.story - 1]
         label = s["label"].upper()
-        shots = [(story(label, s, 1), 1.7), (story(label, s, 3), 3.7),
-                 (end_card(s.get("share_line") or DEFAULT_SHARE), 2.3)]
+        shots = [(story(label, s, 1), 1.5), (story(label, s, 3), 3.0),
+                 (end_card(s.get("share_line") or DEFAULT_SHARE), 2.0)]
         out, cover = out_dir / f"reel-{a.story}.mp4", out_dir / f"reel-{a.story}-cover.jpg"
     else:
         shots = []
