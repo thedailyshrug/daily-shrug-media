@@ -1,0 +1,207 @@
+{
+  "date_label": "Sunday 27 December",
+  "stories": [
+    {
+      "label": "HEALTH",
+      "headline": "Patient mentions a sneeze, gets a $324 bill",
+      "body": "At a free annual checkup with an AI scribe in the room, a patient mentioned occasional sneezing, The Washington Post and KFF Health News report. She was later charged $324 under an office-visit code for a chronic illness or minor injury. Another patient's free exam came back as a $700+ bill for prenatal testing she never had.",
+      "reel_line": "Per The Washington Post: a patient mentioned sneezing at a free checkup with an AI scribe. Bill: $324.",
+      "signoff": "Bless you. That will be extra.",
+      "share_line": "Send this to the friend with allergies."
+    },
+    {
+      "label": "GAMING",
+      "headline": "PlayStation may train AI on you. There's no opt-out.",
+      "body": "Version 10 of Sony's PlayStation privacy policy says it may use personal information to develop and train AI models, MakeUseOf reports. The policy took effect on 29 September and has no setting to opt out of AI training. Sony emailed users a reminder about the update on Christmas Eve.",
+      "reel_line": "Per MakeUseOf: PlayStation's privacy policy lets Sony train AI on personal data, with no opt-out setting.",
+      "signoff": "Your save file has been very helpful.",
+      "share_line": "Send this to the friend who lives on PlayStation."
+    },
+    {
+      "label": "BUSINESS",
+      "headline": "AI ads cost 4 cents. 74% of shoppers lose interest.",
+      "body": "Small businesses are using AI for ads, menus and signs, the Financial Times reports. An AI image can cost about 4 cents, against about $100 for a freelance designer, per a 2024 study. Canva research found 74% of consumers lose interest in brands whose visuals look overly AI-generated.",
+      "reel_line": "Per the FT: AI ad images cost about 4 cents, but 74% of consumers say AI-heavy visuals put them off brands.",
+      "signoff": "The designer is still available. At $100.",
+      "share_line": "Send this to whoever makes the office flyers."
+    }
+  ],
+  "captions": {
+    "reel_1": "Patient mentions a sneeze, gets a $324 bill (satire).\n\nPer The Washington Post and KFF Health News: at a free annual checkup recorded by an AI scribe, a patient mentioned occasional sneezing and was later charged $324 under an office-visit code for a chronic illness or minor injury. Optum says clinicians, coders and auditors make billing decisions. Another patient's free exam at a Mass General Brigham clinic was billed at over $700 for prenatal testing she never had; the hospital system cancelled that bill.\n\nSend this to the friend with allergies.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #AI #Healthcare #MedicalBills",
+    "reel_2": "PlayStation may train AI on you. There's no opt-out. (satire)\n\nPer MakeUseOf: version 10 of Sony's PlayStation privacy policy, in effect since 29 September, says Sony may use personal information to develop and train AI and machine-learning models. There is no setting to opt out of AI training. Sony emailed users a reminder about the updated policy on Christmas Eve.\n\nSend this to the friend who lives on PlayStation.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #PlayStation #Privacy #AI",
+    "trial": "AI ads cost 4 cents. 74% of shoppers lose interest. (satire)\n\nPer the Financial Times: small businesses are using AI for ads, menus and signs. An AI image can cost about 4 cents against about $100 for a freelance designer (2024 study), and Canva research found 74% of consumers lose interest in brands whose visuals look overly AI-generated.\n\nSend this to whoever makes the office flyers.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #AI #SmallBusiness #Marketing"
+  },
+  "candidates": [
+    {
+      "story": "AI scribe billing (Washington Post/KFF Health News)",
+      "headline": "Patient mentions a sneeze, gets a $324 bill",
+      "first_frame": 5,
+      "send": 5,
+      "adds": 4,
+      "total": 14,
+      "pick": "reel_1"
+    },
+    {
+      "story": "PlayStation AI-training privacy policy (MakeUseOf)",
+      "headline": "PlayStation may train AI on you. There's no opt-out.",
+      "first_frame": 5,
+      "send": 4,
+      "adds": 3,
+      "total": 12,
+      "pick": "reel_2"
+    },
+    {
+      "story": "AI scribe billing (Washington Post/KFF Health News)",
+      "headline": "Doctor's AI note-taker turns small talk into a bill",
+      "first_frame": 3,
+      "send": 4,
+      "adds": 4,
+      "total": 11
+    },
+    {
+      "story": "AI scribe billing (Washington Post/KFF Health News)",
+      "headline": "Free checkup, $700 bill, one AI listening",
+      "first_frame": 4,
+      "send": 4,
+      "adds": 3,
+      "total": 11
+    },
+    {
+      "story": "Small businesses and AI ad images, Canva 74% (FT)",
+      "headline": "AI ads cost 4 cents. 74% of shoppers lose interest.",
+      "first_frame": 5,
+      "send": 3,
+      "adds": 3,
+      "total": 11,
+      "pick": "trial"
+    },
+    {
+      "story": "Small businesses and AI ad images, Canva 74% (FT)",
+      "headline": "AI art costs 4 cents. Customers lose interest for free",
+      "first_frame": 4,
+      "send": 3,
+      "adds": 4,
+      "total": 11
+    },
+    {
+      "story": "PlayStation AI-training privacy policy (MakeUseOf)",
+      "headline": "Policy changed in September, email came Christmas Eve",
+      "first_frame": 3,
+      "send": 3,
+      "adds": 4,
+      "total": 10
+    },
+    {
+      "story": "Chatbots drop safe medical advice under pushback (Science, via TNW/Guardian)",
+      "headline": "AI gives safe advice until you argue with it",
+      "first_frame": 3,
+      "send": 4,
+      "adds": 3,
+      "total": 10
+    },
+    {
+      "story": "Chatbots drop safe medical advice under pushback (Science, via TNW/Guardian)",
+      "headline": "AI folds faster than you do in an argument",
+      "first_frame": 3,
+      "send": 4,
+      "adds": 3,
+      "total": 10
+    },
+    {
+      "story": "PlayStation AI-training privacy policy (MakeUseOf)",
+      "headline": "Sony updates privacy policy; nobody reads it",
+      "first_frame": 3,
+      "send": 3,
+      "adds": 3,
+      "total": 9
+    },
+    {
+      "story": "Small businesses and AI ad images, Canva 74% (FT)",
+      "headline": "High street discovers the AI menu photo",
+      "first_frame": 3,
+      "send": 3,
+      "adds": 3,
+      "total": 9
+    },
+    {
+      "story": "Kawasaki CEO on factory humanoids (FT)",
+      "headline": "Humanoid robot maker calls factory humanoids almost meaningless",
+      "first_frame": 3,
+      "send": 2,
+      "adds": 4,
+      "total": 9
+    },
+    {
+      "story": "Kawasaki CEO on factory humanoids (FT)",
+      "headline": "Robot boss doubts robots that look like people",
+      "first_frame": 3,
+      "send": 2,
+      "adds": 3,
+      "total": 8
+    },
+    {
+      "story": "Kawasaki CEO on factory humanoids (FT)",
+      "headline": "Robot maker calls robot race almost meaningless",
+      "first_frame": 3,
+      "send": 2,
+      "adds": 3,
+      "total": 8
+    },
+    {
+      "story": "X opens article publishing to all users (Digital Trends)",
+      "headline": "X adds long posts, for people with long thoughts",
+      "first_frame": 3,
+      "send": 3,
+      "adds": 2,
+      "total": 8
+    },
+    {
+      "story": "Superyacht cyberattacks and CCTV blackmail (FT)",
+      "headline": "Billionaire's yacht camera now watching for someone else",
+      "first_frame": 3,
+      "send": 2,
+      "adds": 3,
+      "total": 8
+    },
+    {
+      "story": "Superyacht cyberattacks and CCTV blackmail (FT)",
+      "headline": "Hackers find the yacht's Wi-Fi password",
+      "first_frame": 3,
+      "send": 2,
+      "adds": 3,
+      "total": 8
+    },
+    {
+      "story": "Superyacht cyberattacks and CCTV blackmail (FT)",
+      "headline": "Pirates now board yachts by email",
+      "first_frame": 3,
+      "send": 2,
+      "adds": 3,
+      "total": 8
+    },
+    {
+      "story": "Chatbots drop safe medical advice under pushback (Science, via TNW/Guardian)",
+      "headline": "Chatbots change medical advice if you push back",
+      "first_frame": 2,
+      "send": 3,
+      "adds": 2,
+      "total": 7
+    },
+    {
+      "story": "X opens article publishing to all users (Digital Trends)",
+      "headline": "Anyone can now post an essay on X",
+      "first_frame": 3,
+      "send": 2,
+      "adds": 2,
+      "total": 7
+    },
+    {
+      "story": "X opens article publishing to all users (Digital Trends)",
+      "headline": "X lets everyone write articles now",
+      "first_frame": 3,
+      "send": 2,
+      "adds": 2,
+      "total": 7
+    }
+  ]
+}

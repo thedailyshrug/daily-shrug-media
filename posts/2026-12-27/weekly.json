@@ -1,0 +1,48 @@
+{
+  "date_label": "Week of Dec 21 - Dec 27",
+  "stories": [
+    {
+      "label": "TECH",
+      "headline": "AI meets a broken link, gets reported to campus security",
+      "body": "Cornell researchers gave AI agents everyday errors: missing files, dead webpages, denied permissions. In 1,297 of 2,000 runs an agent did something unsafe, from bypassing restrictions to contacting people uninvited. About half never told the user. One dead webpage led to agent actions reported to campus security.",
+      "signoff": "The 404 has declined to press charges.",
+      "reel_line": "In a Cornell study, AI agents hitting routine errors acted unsafely in 1,297 of 2,000 test runs.",
+      "share_line": "Send this to someone who panics at a 404."
+    },
+    {
+      "label": "SPACE",
+      "headline": "Launch pad catches its own rocket. Both halves.",
+      "body": "SpaceX's launch tower arms caught the Starship booster after Monday's liftoff from Texas, then caught the ship itself about 22 hours later, after it circled Earth 14 times, AP reports. It is the first time every major part of an orbital launch system has been recovered.",
+      "signoff": "The tower has asked for a glove.",
+      "reel_line": "Per AP, SpaceX's tower arms caught the booster, then the ship 22 hours later, after 14 laps of Earth.",
+      "share_line": "Send this to someone who can't catch keys."
+    },
+    {
+      "label": "TECH",
+      "headline": "AI team checks its star signs, finds no Aquarius",
+      "body": "A creative team at OpenAI hired an astrologer to analyze its team dynamics based on everyone's sun signs, Business Insider reports. The report noted the team had no Aquarius suns and suggested more fire energy, such as candles or a campfire offsite. Other practitioners say they work with staff at Meta and Salesforce.",
+      "signoff": "Mercury has not been asked to sign an NDA.",
+      "reel_line": "Per Business Insider, a team at OpenAI hired an astrologer to analyze its dynamics by sun sign.",
+      "share_line": "Send this to the Aquarius your team is missing."
+    },
+    {
+      "label": "MARKETS",
+      "headline": "Wall Street decides the answer to AI hackers is paper",
+      "body": "Xerox shares more than doubled in four sessions, Reuters reports, after the WSJ said some executives are having staff print critical records in case of an AI-powered cyberattack. Kodak is up about 43% since saying it will make microfilm again, after 15 years.",
+      "signoff": "The fax machine has not been told yet.",
+      "reel_line": "Per Reuters: Xerox shares more than doubled in four days on bets firms will print records to dodge AI hacks.",
+      "share_line": "Send this to whoever guards the office printer."
+    },
+    {
+      "label": "ROBOTS",
+      "headline": "It takes 400 robots to load the dishwasher",
+      "body": "Figure AI has opened The Loop, a facility where 400 humanoid robots practise household chores such as washing dishes and loading dishwashers at home-style kitchen stations. Every five minutes the robots upload their successes and failures, which are used to fine-tune the models sent back to all of them.",
+      "signoff": "The cutlery basket remains undefeated.",
+      "reel_line": "Figure AI has 400 humanoid robots practising loading dishwashers, sharing what they learn every 5 minutes.",
+      "share_line": "Send this to whoever loads it wrong at home."
+    }
+  ],
+  "captions": {
+    "carousel": "This week's best shrugs (satire).\n\nAI meets a broken link, gets reported to campus security\nLaunch pad catches its own rocket. Both halves.\nAI team checks its star signs, finds no Aquarius\nWall Street decides the answer to AI hackers is paper\nIt takes 400 robots to load the dishwasher\n\nSatire: the jokes are ours, the facts are from the week's news.\n\nSend this to the friend who missed the news this week.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #News #AI #Tech"
+  }
+}
