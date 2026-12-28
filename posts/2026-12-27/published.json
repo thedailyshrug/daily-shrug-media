@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {"item": "reel_1", "type": "reel", "media_id": "18110138348342646", "published_at": "2026-12-27T16:30:45-08:00"},
+    {"item": "carousel", "type": "carousel", "media_id": "18132442747904334", "published_at": "2026-12-27T17:31:45-08:00", "note": "weekly best-of; API returned a rate-limit error but the post went live"},
+    {"item": "reel_2", "type": "reel", "media_id": "17910855837655804", "published_at": "2026-12-27T18:30:40-08:00"},
+    {"item": "trial", "type": "trial_reel", "media_id": null, "status": "skipped: Instagram says the account has too few followers for trial reels"}
+  ]
+}
