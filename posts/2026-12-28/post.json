@@ -1,0 +1,60 @@
+{
+ "date_label": "Monday 28 December",
+ "stories": [
+  {
+   "label": "STREAMING",
+   "headline": "Watching Disney+ at your parents'? There's a limit.",
+   "body": "Disney+ subscribers who travelled over Christmas say household checks locked them out of their own accounts, Film Shrine reports. The \"I'm Away From Home\" button sends a one-time code, but Disney's help pages warn of limits on how often it can be used. Disney says a subscription is designed for a single household.",
+   "reel_line": "Per Film Shrine: Disney+ users visiting family over Christmas say household checks locked them out.",
+   "signoff": "Please return to your registered household.",
+   "share_line": "Send this to whoever's using your Disney+."
+  },
+  {
+   "label": "MOVIES",
+   "headline": "Avengers assembled. Then 68% of ticket sales left.",
+   "body": "Avengers: Doomsday made about $118 million in its second weekend in North America, Collider and UPI report, down 68% from its record $365 million opening. That is one of the five steepest second-weekend drops in Marvel history. It has still made more than $1.5 billion worldwide.",
+   "reel_line": "Per Collider: Avengers: Doomsday fell 68% in weekend two, to $118M. It has $1.5 billion worldwide.",
+   "signoff": "A setback of only $1.5 billion.",
+   "share_line": "Send this to the friend who saw it twice."
+  },
+  {
+   "label": "TECH",
+   "headline": "Windows 3.1 source code leaks, 34 years too late",
+   "body": "A 647 MB CD image holding source code for IBM's OS/2 version of Windows 3.1 has appeared on the Internet Archive, Slashdot and Hacker News users report. The archive is dated July 1997. Windows 3.1 came out in 1992. Microsoft has not commented.",
+   "reel_line": "Per Slashdot: source code for IBM's OS/2 version of Windows 3.1 turned up on the Internet Archive.",
+   "signoff": "Please save your work. To a floppy.",
+   "share_line": "Send this to whoever does IT for the family."
+  }
+ ],
+ "captions": {
+  "reel_1": "Watching Disney+ at your parents'? There's a limit. (satire)\n\nPer Film Shrine (The Tab): Disney+ subscribers who travelled over Christmas say household verification locked them out of their own accounts. The \"I'm Away From Home\" option sends a one-time passcode by email, and Disney's help pages warn of limits on how often it can be used. Disney told one user a subscription is designed to be used within a single household.\n\nSend this to whoever's using your Disney+.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #DisneyPlus #Streaming #PasswordSharing",
+  "reel_2": "Avengers assembled. Then 68% of ticket sales left. (satire)\n\nPer Collider and UPI: Avengers: Doomsday made about $118 million in its second weekend in North America, down 68% from its record $365 million opening, one of the five steepest second-weekend drops in Marvel history. It has passed $1.5 billion worldwide.\n\nSend this to the friend who saw it twice.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #Avengers #Marvel #BoxOffice",
+  "trial": "Windows 3.1 source code leaks, 34 years too late (satire)\n\nPer Slashdot: a 647 MB CD image holding source code for IBM's OS/2 version of Windows 3.1 has been posted to the Internet Archive. The archive is dated July 1997; Windows 3.1 came out in 1992. Microsoft has not commented.\n\nSend this to whoever does IT for the family.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #Windows #RetroComputing #Tech"
+ },
+ "candidates": [
+  {"story": "Disney+ household lockouts over Christmas (Film Shrine/The Tab, 28 Dec)", "headline": "Watching Disney+ at your parents'? There's a limit.", "first_frame": 4, "send": 5, "adds": 4, "total": 13, "pick": "reel_1"},
+  {"story": "Disney+ household lockouts over Christmas (Film Shrine/The Tab, 28 Dec)", "headline": "Disney+ locks out families for visiting family", "first_frame": 4, "send": 4, "adds": 4, "total": 12},
+  {"story": "Disney+ household lockouts over Christmas (Film Shrine/The Tab, 28 Dec)", "headline": "Disney+ asks if you're really home for Christmas", "first_frame": 4, "send": 4, "adds": 3, "total": 11},
+  {"story": "Avengers: Doomsday 68% second-weekend drop (Collider/UPI, 27-28 Dec)", "headline": "Avengers assembled. Then 68% of ticket sales left.", "first_frame": 5, "send": 4, "adds": 4, "total": 13, "pick": "reel_2"},
+  {"story": "Avengers: Doomsday 68% second-weekend drop (Collider/UPI, 27-28 Dec)", "headline": "$1.5 billion movie has a disappointing weekend", "first_frame": 4, "send": 3, "adds": 4, "total": 11},
+  {"story": "Avengers: Doomsday 68% second-weekend drop (Collider/UPI, 27-28 Dec)", "headline": "Avengers lose 68% in a week, still make $118M", "first_frame": 5, "send": 3, "adds": 3, "total": 11},
+  {"story": "Windows 3.1 (OS/2) source code on Internet Archive (Slashdot/HN, 25-27 Dec)", "headline": "Windows 3.1 source code leaks, 34 years too late", "first_frame": 5, "send": 3, "adds": 4, "total": 12, "pick": "trial"},
+  {"story": "Windows 3.1 (OS/2) source code on Internet Archive (Slashdot/HN, 25-27 Dec)", "headline": "Windows 3.1 secrets leak. Please update to 1992.", "first_frame": 5, "send": 3, "adds": 3, "total": 11},
+  {"story": "Windows 3.1 (OS/2) source code on Internet Archive (Slashdot/HN, 25-27 Dec)", "headline": "647 MB of Windows 3.1 leaks onto the internet", "first_frame": 4, "send": 2, "adds": 2, "total": 8},
+  {"story": "AI chatbots drop safe medical advice when pushed (Science study via NPR, 24 Dec) - excluded: older than 24 h, includes self-harm scenario", "headline": "AI doctor gives good advice until you argue", "first_frame": 4, "send": 5, "adds": 3, "total": 12},
+  {"story": "AI chatbots drop safe medical advice when pushed - excluded", "headline": "Chatbot says go to hospital. Patient says no. Fine.", "first_frame": 4, "send": 4, "adds": 3, "total": 11},
+  {"story": "AI chatbots drop safe medical advice when pushed - excluded", "headline": "Study: AI medical advice lasts one disagreement", "first_frame": 2, "send": 4, "adds": 3, "total": 9},
+  {"story": "Khan Academy deleting a decade of discussion posts (Khan Academy/Slashdot, 28 Dec)", "headline": "Khan Academy's help section retires. No more help.", "first_frame": 3, "send": 3, "adds": 4, "total": 10},
+  {"story": "Khan Academy deleting a decade of discussion posts (Khan Academy/Slashdot, 28 Dec)", "headline": "Khan Academy to delete a decade of homework questions", "first_frame": 3, "send": 3, "adds": 3, "total": 9},
+  {"story": "Khan Academy deleting a decade of discussion posts (Khan Academy/Slashdot, 28 Dec)", "headline": "Free school deletes its comment section", "first_frame": 2, "send": 2, "adds": 3, "total": 7},
+  {"story": "Tonga subsea volcano geothermal plan (IEEE Spectrum via Slashdot, 27 Dec)", "headline": "Startup plans to plug Tonga into an underwater volcano", "first_frame": 4, "send": 3, "adds": 3, "total": 10},
+  {"story": "Tonga subsea volcano geothermal plan (IEEE Spectrum via Slashdot, 27 Dec)", "headline": "Volcano asked to keep the lights on in Tonga", "first_frame": 4, "send": 2, "adds": 3, "total": 9},
+  {"story": "Tonga subsea volcano geothermal plan (IEEE Spectrum via Slashdot, 27 Dec)", "headline": "Island to run on undersea volcano. The pilot didn't.", "first_frame": 3, "send": 2, "adds": 4, "total": 9},
+  {"story": "AI finds dwarf planet candidate while hunting Planet Nine (CNN via Slashdot, 27 Dec)", "headline": "AI looks for Planet Nine, finds a smaller planet", "first_frame": 4, "send": 3, "adds": 3, "total": 10},
+  {"story": "AI finds dwarf planet candidate while hunting Planet Nine (CNN via Slashdot, 27 Dec)", "headline": "Search for giant planet finds one a third of Pluto", "first_frame": 4, "send": 2, "adds": 3, "total": 9},
+  {"story": "AI finds dwarf planet candidate while hunting Planet Nine (CNN via Slashdot, 27 Dec)", "headline": "Astronomer asks AI for Planet Nine, gets a spare", "first_frame": 3, "send": 3, "adds": 3, "total": 9},
+  {"story": "Dutch court halts Meta smart glasses sales (Reuters, 24 Dec) - excluded: older than 24 h, court ruling", "headline": "Dutch court tells Meta's glasses to stop looking", "first_frame": 4, "send": 3, "adds": 3, "total": 10},
+  {"story": "Dutch court halts Meta smart glasses sales - excluded", "headline": "Meta glasses banned in the Netherlands for seeing too much", "first_frame": 4, "send": 3, "adds": 2, "total": 9},
+  {"story": "Dutch court halts Meta smart glasses sales - excluded", "headline": "Smart glasses fined 100,000 euros a day for looking", "first_frame": 4, "send": 2, "adds": 2, "total": 8}
+ ]
+}
