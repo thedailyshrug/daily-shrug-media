@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {"item": "reel_1", "type": "reel", "media_id": "18134313625857083", "published_at": "2026-12-28T16:30:35-08:00"},
+    {"item": "reel_2", "type": "reel", "media_id": "18673777795035971", "published_at": "2026-12-28T18:30:35-08:00"},
+    {"item": "trial", "type": "trial_reel", "media_id": null, "status": "skipped: Instagram says the account has too few followers for trial reels"}
+  ]
+}
