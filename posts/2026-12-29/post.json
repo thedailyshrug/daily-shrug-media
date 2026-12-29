@@ -1,0 +1,224 @@
+{
+ "date_label": "Tuesday 29 December",
+ "stories": [
+  {
+   "label": "TECH",
+   "headline": "Seagate recycled his rare SSD, then found a spare",
+   "body": "A YouTuber sent Seagate his limited-edition Cyberpunk 2077 SSD, one of 2,077 made, under warranty. Seagate recycled the drive and its heatsink and said it could not replace it. He lost the drive and his data. After public backlash, Seagate apologised, found another in its warehouse and added a 1TB SSD, Dexerto reports.",
+   "reel_line": "Per Dexerto: Seagate recycled a rare SSD sent in under warranty, then found a replacement after backlash.",
+   "signoff": "Seagate's warehouse is now one drive lighter.",
+   "share_line": "For the friend who keeps every box."
+  },
+  {
+   "label": "AI",
+   "headline": "Hacker copies Google's AI code over Christmas",
+   "body": "Google says an attacker copied code from its Gemini 4 Hydrogen and Gemini 4 Carbon AI models on December 24 and 25, through a vulnerability involving an employee credential, TNW reports. Google says it found no sign that customer, user or training data was accessed, and it has reported the incident to the SEC.",
+   "reel_line": "Per TNW: Google says an attacker copied two Gemini models' code on Dec 24-25. No sign of user data access.",
+   "signoff": "At least someone worked through the holidays.",
+   "share_line": "Tag whoever uses one password for everything."
+  },
+  {
+   "label": "AI",
+   "headline": "AI app tests some users for fraud. Users find the test.",
+   "body": "Anthropic ran a fraud-prevention test in its Claude desktop app on fewer than 10% of personal accounts from Dec 15, collecting details of users' hardware, network, region and security settings, Yahoo Finance reports. Users found the code over the weekend. Anthropic says it targeted bulk fake accounts, and the test is over.",
+   "reel_line": "Per Yahoo Finance: Claude's desktop app ran a fraud test on under 10% of personal accounts. It has ended.",
+   "signoff": "Score so far: users 1, fraud test 0.",
+   "share_line": "Show this to whoever reads the terms."
+  }
+ ],
+ "captions": {
+  "reel_1": "Seagate recycled his rare SSD, then found a spare (satire)\n\nPer Dexerto and Windows Central: a YouTuber sent Seagate his limited-edition Cyberpunk 2077 FireCuda 520 SSD, one of 2,077 made, while it was under warranty. Seagate recycled the drive and its heatsink and first said it could not replace it; he lost the drive and his data. After public backlash, Seagate apologised, found another drive of the same edition in its warehouse and added a 1TB SSD.\n\nFor the friend who keeps every box.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #Seagate #Cyberpunk2077 #Tech",
+  "reel_2": "Hacker copies Google's AI code over Christmas (satire)\n\nPer TNW: Google says an attacker copied code from its Gemini 4 Hydrogen and Gemini 4 Carbon AI models on December 24 and 25, through a vulnerability involving an employee credential. Google says it has seen no signs of access to customer, user or training data, has blocked the attacker and is working with law enforcement.\n\nTag whoever uses one password for everything.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #Google #Gemini #CyberSecurity",
+  "trial": "AI app tests some users for fraud. Users find the test. (satire)\n\nPer Yahoo Finance: Anthropic ran a fraud-prevention test in its Claude desktop app on fewer than 10% of Free, Pro, Max and Ultra accounts from Dec 15, gathering information about users' hardware, network, region and security settings. Users found the code over the weekend. Anthropic says the test targeted bulk fake accounts after a spike in account abuse, and that the test is over.\n\nShow this to whoever reads the terms.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #AI #Privacy #Tech"
+ },
+ "candidates": [
+  {
+   "story": "Seagate recycles rare Cyberpunk SSD, finds a replacement after backlash (Dexerto, 28 Dec)",
+   "headline": "Seagate recycled his rare SSD, then found a spare",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 4,
+   "total": 12,
+   "pick": "reel_1"
+  },
+  {
+   "story": "Seagate recycles rare Cyberpunk SSD, finds a replacement after backlash (Dexerto, 28 Dec)",
+   "headline": "One of 2,077 Cyberpunk SSDs sent to Seagate. Recycled.",
+   "first_frame": 5,
+   "send": 3,
+   "adds": 3,
+   "total": 11
+  },
+  {
+   "story": "Seagate recycles rare Cyberpunk SSD, finds a replacement after backlash (Dexerto, 28 Dec)",
+   "headline": "Seagate recycles a rare drive, apologises in the comments",
+   "first_frame": 4,
+   "send": 3,
+   "adds": 4,
+   "total": 11
+  },
+  {
+   "story": "Activate/WSJ: multitasking adds up to a 32-hour day (Gizmodo, 26 Dec) - dropped: older than 24 h",
+   "headline": "US adults now fit 32 hours into a 24-hour day",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 3,
+   "total": 11
+  },
+  {
+   "story": "Blackboard offline worldwide before exams (Anadolu, 27 Dec) - dropped: older than 24 h",
+   "headline": "Blackboard goes offline worldwide. Exams stay on.",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 3,
+   "total": 11
+  },
+  {
+   "story": "Attacker copied Gemini 4 model code over Christmas (TNW, 29 Dec)",
+   "headline": "Hacker copies Google's AI code over Christmas",
+   "first_frame": 4,
+   "send": 3,
+   "adds": 3,
+   "total": 10,
+   "pick": "reel_2"
+  },
+  {
+   "story": "Blackboard offline worldwide before exams (Anadolu, 27 Dec) - dropped: older than 24 h",
+   "headline": "Course notes locked in Blackboard, days before exams",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 2,
+   "total": 10
+  },
+  {
+   "story": "Attacker copied Gemini 4 model code over Christmas (TNW, 29 Dec)",
+   "headline": "Google's Gemini code copied using an employee login",
+   "first_frame": 4,
+   "send": 3,
+   "adds": 2,
+   "total": 9
+  },
+  {
+   "story": "Claude desktop app fraud-prevention test ended (Yahoo Finance, 29 Dec)",
+   "headline": "AI app tests some users for fraud. Users find the test.",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 3,
+   "total": 9,
+   "pick": "trial"
+  },
+  {
+   "story": "Claude desktop app fraud-prevention test ended (Yahoo Finance, 29 Dec)",
+   "headline": "Claude app checked your hardware to see if you're real",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 3,
+   "total": 9
+  },
+  {
+   "story": "Mistral notifies Vibe users of early-November sandbox intrusion (Arageek, 27 Dec)",
+   "headline": "Mistral tells users of a November break-in on Dec 24",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 3,
+   "total": 9
+  },
+  {
+   "story": "Mistral notifies Vibe users of early-November sandbox intrusion (Arageek, 27 Dec)",
+   "headline": "AI coding sandboxes broken into. Users told 50 days later.",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 3,
+   "total": 9
+  },
+  {
+   "story": "Springer Nature sites offline since 24 Dec (TNW, updated 28 Dec)",
+   "headline": "Nature's site is down. So is its study on fake AI citations.",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 3,
+   "total": 9
+  },
+  {
+   "story": "Activate/WSJ: multitasking adds up to a 32-hour day (Gizmodo, 26 Dec) - dropped: older than 24 h",
+   "headline": "Your day has 24 hours. Your screen time math has 32.",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 3,
+   "total": 9
+  },
+  {
+   "story": "Attacker copied Gemini 4 model code over Christmas (TNW, 29 Dec)",
+   "headline": "Someone copied Google's AI code. Over Christmas.",
+   "first_frame": 4,
+   "send": 2,
+   "adds": 2,
+   "total": 8
+  },
+  {
+   "story": "Springer Nature sites offline since 24 Dec (TNW, updated 28 Dec)",
+   "headline": "1,000+ journals can't take papers since Christmas Eve",
+   "first_frame": 4,
+   "send": 2,
+   "adds": 2,
+   "total": 8
+  },
+  {
+   "story": "Activate/WSJ: multitasking adds up to a 32-hour day (Gizmodo, 26 Dec) - dropped: older than 24 h",
+   "headline": "AI chat added 13 minutes to a day that's already full",
+   "first_frame": 3,
+   "send": 2,
+   "adds": 2,
+   "total": 7
+  },
+  {
+   "story": "Blackboard offline worldwide before exams (Anadolu, 27 Dec) - dropped: older than 24 h",
+   "headline": "Exam season, now with no course materials",
+   "first_frame": 2,
+   "send": 3,
+   "adds": 2,
+   "total": 7
+  },
+  {
+   "story": "Claude desktop app fraud-prevention test ended (Yahoo Finance, 29 Dec)",
+   "headline": "Chatbot fraud test ends the week users found it",
+   "first_frame": 2,
+   "send": 2,
+   "adds": 2,
+   "total": 6
+  },
+  {
+   "story": "Mistral notifies Vibe users of early-November sandbox intrusion (Arageek, 27 Dec)",
+   "headline": "Rotate your passwords, says Mistral, 50 days on",
+   "first_frame": 2,
+   "send": 2,
+   "adds": 2,
+   "total": 6
+  },
+  {
+   "story": "Springer Nature sites offline since 24 Dec (TNW, updated 28 Dec)",
+   "headline": "Science publisher closed since Christmas Eve",
+   "first_frame": 2,
+   "send": 2,
+   "adds": 2,
+   "total": 6
+  }
+ ],
+ "checks": [
+  {
+   "story": "Seagate recycled rare SSD (Dexerto 28 Dec; Windows Central 15 Dec)",
+   "passed": true,
+   "notes": "Rechecked: 2,077 units, under-warranty send-in, drive and heatsink recycled, initial refusal to replace, loss of drive and data, apology, warehouse replacement plus 1TB SSD all supported. Seagate named as responsible party. Sign-off rewritten once: first draft echoed the owner's own complaint (rephrased-quote rule). Banned-phrase scan clean."
+  },
+  {
+   "story": "Gemini 4 code copied over Christmas (TNW 29 Dec)",
+   "passed": true,
+   "notes": "Rechecked: Dec 24-25, code from Gemini 4 Hydrogen and Carbon, vulnerability involving an employee credential (not stated as a login), no signs of access to customer/user/training data, SEC filing. Headline names the attacker, Google as the system. reel_line shortened to under 110 chars. Banned-phrase scan clean."
+  },
+  {
+   "story": "Claude desktop fraud-prevention test (Yahoo Finance 29 Dec)",
+   "passed": true,
+   "notes": "Rechecked: test from Dec 15, under 10% of Free/Pro/Max/Ultra accounts, hardware/network/region/security data, users found code over the weekend, account-abuse rationale, test ended. Keystroke claims left out (reported by others, not confirmed). Sign-off rewritten once: first draft built on the company's own quoted phrase. Banned-phrase scan clean."
+  }
+ ]
+}
