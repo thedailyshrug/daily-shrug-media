@@ -1,0 +1,196 @@
+{
+ "date_label": "Wednesday 30 December",
+ "stories": [
+  {
+   "label": "CUSTOMER SERVICE",
+   "headline": "Chatbot hands you to a human. 83% repeat themselves.",
+   "body": "In a Five9 survey of 3,000 consumers in the US, UK and Germany, 83% said they still have to repeat themselves at least sometimes after an AI agent transfers them to a human. Meanwhile 96% of business decision-makers believed their systems kept the details, Business Standard reports.",
+   "reel_line": "Per Business Standard: 83% of consumers repeat themselves after an AI agent hands them to a human.",
+   "signoff": "96% of business leaders think the human already knows.",
+   "share_line": "Forward to whoever yells 'agent' at the bot."
+  },
+  {
+   "label": "TECH",
+   "headline": "Microsoft AI says old Copilot chats get erased. Maybe.",
+   "body": "Personal Copilot users must sign in to Microsoft's updated app by Thursday, Dec 31, to move eligible old chats; after that, they can't be moved. Microsoft's support pages don't say leftovers are erased. A reply on Microsoft's forum says they are, but it is labeled an AI answer and flagged as possibly incorrect, Startup Fortune reports.",
+   "reel_line": "Per Startup Fortune: personal Copilot users must sign in to the new app by Dec 31 to move old chats.",
+   "signoff": "The deadline to find out is Thursday.",
+   "share_line": "Ping the coworker who lives in Copilot."
+  },
+  {
+   "label": "STREAMING",
+   "headline": "YouTube TV now $89.99. Old TVs get one game at a time.",
+   "body": "YouTube TV's plan rises from $82.99 to $89.99 a month, $84 more a year, from the first bill on or after Jan 6. After February 2027, multiview, which shows up to four games at once, stops working on some older TVs, streaming devices and consoles, TheStreet reports. Single channels and recordings still work.",
+   "reel_line": "Per TheStreet: YouTube TV rises to $89.99 a month; multiview ends on some older devices after Feb 2027.",
+   "signoff": "The new price works on every device.",
+   "share_line": "DM the friend with four games on at once."
+  }
+ ],
+ "captions": {
+  "reel_1": "Chatbot hands you to a human. 83% repeat themselves. (satire)\n\nPer Business Standard, citing Five9 research: in a survey of 3,000 consumers in the US, UK and Germany, 83% said they still have to repeat themselves at least sometimes after being transferred from an AI agent to a human. 96% of business decision-makers believed their systems retained the necessary information.\n\nForward to whoever yells 'agent' at the bot.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #CustomerService #AI #Chatbots",
+  "reel_2": "Microsoft AI says old Copilot chats get erased. Maybe. (satire)\n\nPer Startup Fortune: Microsoft is moving personal Copilot users to an updated app. People who use a personal Microsoft, Google or Apple account must sign in to it by Thursday, Dec 31, to migrate eligible old chats; after that, the content can't be moved. Group chat threads don't transfer. Microsoft's support pages don't say leftover content will be erased; a reply on a Microsoft forum says it will, but it is labeled an AI answer and flagged as possibly incorrect.\n\nPing the coworker who lives in Copilot.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #Copilot #Microsoft #Tech",
+  "trial": "YouTube TV now $89.99. Old TVs get one game at a time. (satire)\n\nPer TheStreet: YouTube TV's plan rises from $82.99 to $89.99 a month ($84 more a year) for existing subscribers from their first billing cycle on or after Jan. 6. After February 2027, multiview, which shows up to four games at once, stops working on some older smart TVs, streaming devices and consoles. Single-channel live TV, recordings and on-demand still work.\n\nDM the friend with four games on at once.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #YouTubeTV #Streaming #CordCutting"
+ },
+ "candidates": [
+  {
+   "story": "AI-to-human support handoffs: 83% repeat themselves (Business Standard, 30 Dec, citing Five9)",
+   "headline": "Chatbot hands you to a human. 83% repeat themselves.",
+   "first_frame": 5,
+   "send": 5,
+   "adds": 4,
+   "total": 14,
+   "pick": "reel_1"
+  },
+  {
+   "story": "AI-to-human support handoffs: 83% repeat themselves (Business Standard, 30 Dec, citing Five9)",
+   "headline": "83% explain it twice: once to the bot, once to a human",
+   "first_frame": 5,
+   "send": 4,
+   "adds": 4,
+   "total": 13
+  },
+  {
+   "story": "AI-to-human support handoffs: 83% repeat themselves (Business Standard, 30 Dec, citing Five9)",
+   "headline": "Bot transfers you to a person. You start again.",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 3,
+   "total": 11
+  },
+  {
+   "story": "Copilot personal users must sign in by Dec 31 to move old chats (Startup Fortune, 30 Dec)",
+   "headline": "Sign in to Copilot by Thursday or your chats stay behind",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 4,
+   "total": 12,
+   "note": "failed strict check 6 (reads like a real notice); rewritten"
+  },
+  {
+   "story": "Copilot personal users must sign in by Dec 31 to move old chats (Startup Fortune, 30 Dec)",
+   "headline": "Will old Copilot chats be erased? Microsoft's AI isn't sure",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 4,
+   "total": 10
+  },
+  {
+   "story": "Copilot personal users must sign in by Dec 31 to move old chats (Startup Fortune, 30 Dec)",
+   "headline": "Copilot chats move to a new app. Deadline: Thursday.",
+   "first_frame": 4,
+   "send": 3,
+   "adds": 2,
+   "total": 9
+  },
+  {
+   "story": "YouTube TV rises to $89.99; multiview ends on some older devices (TheStreet, 30 Dec)",
+   "headline": "YouTube TV hits $89.99. Older TVs lose multiview.",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 3,
+   "total": 11,
+   "note": "could run on a wire service; rewritten"
+  },
+  {
+   "story": "YouTube TV rises to $89.99; multiview ends on some older devices (TheStreet, 30 Dec)",
+   "headline": "YouTube TV costs $84 more a year. Old TVs lose multiview.",
+   "first_frame": 5,
+   "send": 3,
+   "adds": 3,
+   "total": 11
+  },
+  {
+   "story": "YouTube TV rises to $89.99; multiview ends on some older devices (TheStreet, 30 Dec)",
+   "headline": "Pay $7 more for YouTube TV, watch fewer games on an old TV",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 3,
+   "total": 11
+  },
+  {
+   "story": "Verizon raises older plans $1-$5 a line from Jan 7 (Rolling Out, 29 Dec)",
+   "headline": "Your old Verizon plan costs up to $5 more a line on Jan 7",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 1,
+   "total": 9
+  },
+  {
+   "story": "Verizon raises older plans $1-$5 a line from Jan 7 (Rolling Out, 29 Dec)",
+   "headline": "Verizon's older plans go up $5 a line. Reason: content.",
+   "first_frame": 4,
+   "send": 3,
+   "adds": 2,
+   "total": 9
+  },
+  {
+   "story": "Verizon raises older plans $1-$5 a line from Jan 7 (Rolling Out, 29 Dec)",
+   "headline": "Verizon: $5 more a line, plus hotspot data. Merry January.",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 3,
+   "total": 9
+  },
+  {
+   "story": "SpaceX reportedly used Claude to train Grok, lost access (TNW citing NYT, 30 Dec)",
+   "headline": "Grok's homework was 100,000 answers from Claude, per NYT",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 3,
+   "total": 9
+  },
+  {
+   "story": "SpaceX reportedly used Claude to train Grok, lost access (TNW citing NYT, 30 Dec)",
+   "headline": "SpaceX wanted 1M Claude answers for Grok. Got 100,000.",
+   "first_frame": 4,
+   "send": 2,
+   "adds": 3,
+   "total": 9
+  },
+  {
+   "story": "SpaceX reportedly used Claude to train Grok, lost access (TNW citing NYT, 30 Dec)",
+   "headline": "SpaceX trained Grok on Claude for a year, report says",
+   "first_frame": 3,
+   "send": 2,
+   "adds": 2,
+   "total": 7
+  },
+  {
+   "story": "Copilot personal users must sign in by Dec 31 to move old chats (Startup Fortune, 30 Dec)",
+   "headline": "Microsoft AI says old Copilot chats get erased. Maybe.",
+   "first_frame": 3,
+   "send": 4,
+   "adds": 4,
+   "total": 11,
+   "pick": "reel_2",
+   "note": "rewrite after strict check; tie at 11 with YouTube TV, Copilot taken for Reel 2 because its deadline is tomorrow"
+  },
+  {
+   "story": "YouTube TV rises to $89.99; multiview ends on some older devices (TheStreet, 30 Dec)",
+   "headline": "YouTube TV now $89.99. Old TVs get one game at a time.",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 3,
+   "total": 11,
+   "pick": "trial",
+   "note": "rewrite"
+  }
+ ],
+ "checks": [
+  {
+   "story": "AI-to-human handoffs (Business Standard 30 Dec; Five9 release 24 Jun 2026)",
+   "passed": true,
+   "notes": "Rechecked: 83% repeat themselves at least sometimes after transfer from an AI agent (Five9 release wording); 3,000 consumers in US/UK/Germany; 96% of business decision-makers believed systems retained information (Business Standard). Survey is Five9's, reported today by Business Standard; both named. No injuries or losses. No borrowed joke or quote. Banned-phrase scan clean."
+  },
+  {
+   "story": "Copilot Dec 31 sign-in deadline (Startup Fortune 30 Dec; Windows Central 21 Dec)",
+   "passed": true,
+   "notes": "First headline failed check 6 (read like a real Microsoft notice); rewritten to the forum AI answer angle and rechecked: personal-account sign-in by Thursday Dec 31, eligible chats can't move afterward, group chat threads don't transfer, support pages don't say content is erased, forum reply labeled AI answer claims erasure and is flagged as possibly incorrect. Caption states the real deadline so the card can't be mistaken for an alarm. Banned-phrase scan clean."
+  },
+  {
+   "story": "YouTube TV price and multiview (TheStreet 30 Dec)",
+   "passed": true,
+   "notes": "First headline could run on a wire service; rewritten and rechecked: $82.99 to $89.99 a month, $84 a year, existing subscribers from first billing cycle on or after Jan 6, multiview (up to four games) stops on some older devices after February 2027, single-channel live TV/recordings/on-demand still work. YouTube named as responsible party. Banned-phrase scan clean."
+  }
+ ]
+}
