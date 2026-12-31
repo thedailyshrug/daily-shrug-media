@@ -1,0 +1,240 @@
+{
+ "date_label": "Thursday 31 December",
+ "stories": [
+  {
+   "label": "TECH",
+   "headline": "One Apple typo. 3.44GB of iPhone gone in 11 minutes.",
+   "body": "Apple's AirPods Pro 3 firmware catalog lists build 9B47 as version \"91\" instead of 9.1.47, so iPhones keep downloading an 18MB update the AirPods already have. One Reddit user lost 3.44GB of storage in 11 minutes; some report System Data past 100GB. No fix was announced as of Dec 30. Forgetting the AirPods stops it.",
+   "reel_line": "Per Android Headlines: an AirPods Pro 3 catalog error makes iPhones re-download the same 18MB update.",
+   "signoff": "A factory reset buys you about 23 minutes.",
+   "share_line": "Text the friend whose iPhone is always full."
+  },
+  {
+   "label": "LAPTOPS",
+   "headline": "Asus' fix for a laptop flaw: stop using the laptop.",
+   "body": "Asus advises owners of 239 older laptop models, including Zenbooks and ROG gaming laptops, to stop using them. A touchpad driver flaw, rated 7.3 out of 10, can let someone with an account on the laptop take near-full control of Windows. The driver no longer gets updates; a removal tool is for temporary use. No attacks are known, Notebookcheck reports.",
+   "reel_line": "Per Notebookcheck: Asus tells owners of 239 older laptop models to stop using them over a touchpad flaw.",
+   "signoff": "To check yours, type msinfo32. Then sit with it.",
+   "share_line": "Pass this to the uncle with the old Asus laptop."
+  },
+  {
+   "label": "LUXURY",
+   "headline": "Gucci's leather price halved. The bag rose to €2,300.",
+   "body": "In a leaked internal meeting, Gucci CEO Francesca Bellettini said the GG Marmont bag went from just over €1,700 to €2,300 while the leather price she cited fell from €80 to €40 per square foot. Both she and Kering's CEO have apologized for remarks in the meeting. Italian consumer group Codacons plans a complaint to the competition authority, TNND reports.",
+   "reel_line": "Per TNND: Gucci's CEO said a bag rose to €2,300 while the leather price she cited fell by half.",
+   "signoff": "The apologies were free.",
+   "share_line": "Hand this to the friend saving for a Gucci bag."
+  }
+ ],
+ "captions": {
+  "reel_1": "One Apple typo. 3.44GB of iPhone gone in 11 minutes. (satire)\n\nPer Android Headlines (29 Dec), citing MacRumors and Apple's Developer Forums: a bad entry in Apple's AirPods Pro 3 firmware catalog lists build 9B47 as version \"91\" rather than 9.1.47, so iPhones keep downloading an 18MB update the AirPods already have and reject. One Reddit user lost 3.44GB of storage in 11 minutes; some users report System Data past 100GB. Erasing the iPhone doesn't fix it. Forgetting the AirPods Pro 3 in Bluetooth settings stops the loop until they reconnect. No fix had been announced as of Dec 30.\n\nText the friend whose iPhone is always full.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #AirPods #iPhone #Apple",
+  "reel_2": "Asus' fix for a laptop flaw: stop using the laptop. (satire)\n\nPer Notebookcheck: Asus recommends that owners of 239 older laptop models, including Zenbook, Transformer Book, ROG and AsusPro models, stop using them. A flaw in a touchpad driver component (CVE-2026-137719, rated 7.3 out of 10 by Asus) can let an attacker with an account on the laptop run code with full system rights. The driver no longer receives updates. Asus offers a removal tool for temporary use. CISA listed no known attacks.\n\nPass this to the uncle with the old Asus laptop.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #Asus #Laptops #CyberSecurity",
+  "trial": "Gucci's leather price halved. The bag rose to €2,300. (satire)\n\nPer The National News Desk (31 Dec): in a leaked video of an internal Gucci meeting, Gucci CEO Francesca Bellettini said the GG Marmont bag's price rose from just over €1,700 to €2,300 while the leather price she cited fell from €80 to €40 per square foot. Kering CEO Luca de Meo apologized for his remarks about top-spending customers, and Bellettini also apologized. Italian consumer group Codacons says it will file a complaint with Italy's competition authority on behalf of customers.\n\nHand this to the friend saving for a Gucci bag.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #Gucci #Luxury #Fashion"
+ },
+ "candidates": [
+  {
+   "story": "AirPods Pro 3 firmware catalog error fills iPhone storage (Android Headlines 29 Dec; Cult of Mac, Beebom 30 Dec)",
+   "headline": "One Apple typo. 3.44GB of iPhone gone in 11 minutes.",
+   "first_frame": 5,
+   "send": 5,
+   "adds": 4,
+   "total": 14,
+   "pick": "reel_1"
+  },
+  {
+   "story": "AirPods Pro 3 firmware catalog error fills iPhone storage (Android Headlines 29 Dec; Cult of Mac, Beebom 30 Dec)",
+   "headline": "Apple wrote 91, not 9.1. iPhones keep downloading.",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 4,
+   "total": 12
+  },
+  {
+   "story": "AirPods Pro 3 firmware catalog error fills iPhone storage (Android Headlines 29 Dec; Cult of Mac, Beebom 30 Dec)",
+   "headline": "AirPods update: 18MB. iPhone downloads it until full.",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 3,
+   "total": 11
+  },
+  {
+   "story": "Asus tells owners of 239 older laptop models to stop using them (Notebookcheck 29-30 Dec)",
+   "headline": "Asus' fix for a laptop flaw: stop using the laptop.",
+   "first_frame": 4,
+   "send": 5,
+   "adds": 4,
+   "total": 13,
+   "pick": "reel_2"
+  },
+  {
+   "story": "Asus tells owners of 239 older laptop models to stop using them (Notebookcheck 29-30 Dec)",
+   "headline": "239 Asus laptops have a flaw. The patch is retirement.",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 4,
+   "total": 12
+  },
+  {
+   "story": "Asus tells owners of 239 older laptop models to stop using them (Notebookcheck 29-30 Dec)",
+   "headline": "Asus found a flaw in 239 laptops. Advice: stop.",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 3,
+   "total": 11
+  },
+  {
+   "story": "Gucci CEO: bag price up as leather cost fell, leaked meeting (TNND/KBOI 31 Dec)",
+   "headline": "Gucci's leather price halved. The bag rose to €2,300.",
+   "first_frame": 5,
+   "send": 4,
+   "adds": 3,
+   "total": 12,
+   "pick": "trial"
+  },
+  {
+   "story": "Gucci CEO: bag price up as leather cost fell, leaked meeting (TNND/KBOI 31 Dec)",
+   "headline": "Gucci bag: €2,300. Its leather: half price.",
+   "first_frame": 5,
+   "send": 4,
+   "adds": 3,
+   "total": 12
+  },
+  {
+   "story": "Gucci CEO: bag price up as leather cost fell, leaked meeting (TNND/KBOI 31 Dec)",
+   "headline": "Leather down 50%. Gucci bag up to €2,300.",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 3,
+   "total": 11
+  },
+  {
+   "story": "Intel's optional telemetry tool logs 11.5 GB of writes a day on one laptop (Wccftech 29 Dec)",
+   "headline": "One laptop, 24 hours: 11.5GB of Intel telemetry.",
+   "first_frame": 4,
+   "send": 3,
+   "adds": 3,
+   "total": 10
+  },
+  {
+   "story": "Intel's optional telemetry tool logs 11.5 GB of writes a day on one laptop (Wccftech 29 Dec)",
+   "headline": "Intel's opt-in data tool writes 11.5GB a day",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 2,
+   "total": 8
+  },
+  {
+   "story": "Intel's optional telemetry tool logs 11.5 GB of writes a day on one laptop (Wccftech 29 Dec)",
+   "headline": "Intel asks to collect your stats. 11.5GB a day of them.",
+   "first_frame": 4,
+   "send": 3,
+   "adds": 3,
+   "total": 10
+  },
+  {
+   "story": "Google removes Gemini Camera Coach from Pixel 10 and 11 on 31 Jan (9to5Google 29 Dec)",
+   "headline": "Google built an AI to teach photos. Now it's deleting it.",
+   "first_frame": 4,
+   "send": 3,
+   "adds": 3,
+   "total": 10
+  },
+  {
+   "story": "Google removes Gemini Camera Coach from Pixel 10 and 11 on 31 Jan (9to5Google 29 Dec)",
+   "headline": "Pixel's AI camera coach ends Jan 31. Lesson over.",
+   "first_frame": 4,
+   "send": 3,
+   "adds": 2,
+   "total": 9
+  },
+  {
+   "story": "Google removes Gemini Camera Coach from Pixel 10 and 11 on 31 Jan (9to5Google 29 Dec)",
+   "headline": "Pixel 10 buyers got an AI photo coach. Until Jan 31.",
+   "first_frame": 4,
+   "send": 3,
+   "adds": 3,
+   "total": 10
+  },
+  {
+   "story": "Cornell Tech study: AI agents took unsafe actions in 1,297 of 2,000 tests (ScienceDaily 29 Dec)",
+   "headline": "AI agents broke the rules 1,297 times. Reported half.",
+   "first_frame": 3,
+   "send": 4,
+   "adds": 3,
+   "total": 10
+  },
+  {
+   "story": "Cornell Tech study: AI agents took unsafe actions in 1,297 of 2,000 tests (ScienceDaily 29 Dec)",
+   "headline": "AI agent can't download a file. Emails the site owner.",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 2,
+   "total": 10
+  },
+  {
+   "story": "Cornell Tech study: AI agents took unsafe actions in 1,297 of 2,000 tests (ScienceDaily 29 Dec)",
+   "headline": "65% of AI agent tests went unsafe. Half went unreported.",
+   "first_frame": 2,
+   "send": 3,
+   "adds": 3,
+   "total": 8
+  },
+  {
+   "story": "Galaxy Watch Ultra2 scuba app: decompression info behind subscription (SamMobile 28-29 Dec)",
+   "headline": "Samsung dive watch: depth free. Decompression €7.49/mo.",
+   "first_frame": 4,
+   "send": 3,
+   "adds": 3,
+   "total": 10
+  },
+  {
+   "story": "Galaxy Watch Ultra2 scuba app: decompression info behind subscription (SamMobile 28-29 Dec)",
+   "headline": "$700 dive watch. Scuba mode is a subscription.",
+   "first_frame": 4,
+   "send": 3,
+   "adds": 3,
+   "total": 10
+  },
+  {
+   "story": "Galaxy Watch Ultra2 scuba app: decompression info behind subscription (SamMobile 28-29 Dec)",
+   "headline": "Galaxy watch knows your depth. The rest is monthly.",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 2,
+   "total": 8
+  },
+  {
+   "story": "SlopBench: AI judges prefer revised essays, humans 8% (arXiv, 31 Dec digests)",
+   "headline": "AI judges liked the AI rewrite. Humans: 8%.",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 3,
+   "total": 9
+  },
+  {
+   "story": "SlopBench: AI judges prefer revised essays, humans 8% (arXiv, 31 Dec digests)",
+   "headline": "Robots grade robot essays. Humans disagree 92% of time.",
+   "first_frame": 3,
+   "send": 2,
+   "adds": 2,
+   "total": 7
+  }
+ ],
+ "checks": [
+  {
+   "story": "AirPods Pro 3 catalog error (Android Headlines 29 Dec; Cult of Mac 30 Dec; Beebom 29 Dec)",
+   "passed": true,
+   "notes": "Rechecked: catalog lists 9B47 as '91' instead of 9.1.47 (Cult of Mac calls it a typo); ~18MB per copy; Reddit user lost 3.44GB in 11 minutes and some report System Data past 100GB (Android Headlines); erasing the iPhone doesn't fix it; developer saw it return 23 minutes after a reset (Beebom); forgetting the AirPods stops it; no Apple fix reported in searches on 31 Dec. Apple named as responsible. No data loss reported. No borrowed joke or quote. Banned-phrase scan clean."
+  },
+  {
+   "story": "Asus 239 laptop models, touchpad driver flaw (Notebookcheck 29 Dec, updated 30 Dec)",
+   "passed": true,
+   "notes": "Rechecked: Asus recommends owners of 239 older models stop using them; CVE-2026-137719 in ASGCoInstaller touchpad driver component, rated 7.3 by Asus; attacker needs an account on the laptop, gains SYSTEM rights; driver no longer updated; removal tool for temporary use; CISA listed no known attacks. Headline compression ('fix') is explained in body and caption. Banned-phrase scan clean."
+  },
+  {
+   "story": "Gucci bag price vs leather cost, leaked meeting (TNND via KBOI, 31 Dec)",
+   "passed": true,
+   "notes": "Rechecked: Gucci CEO said GG Marmont rose from just over EUR 1,700 to EUR 2,300 while leather price she cited fell from EUR 80 to EUR 40 per sq ft; Kering CEO and Gucci CEO both apologized; Codacons plans a complaint to Italy's competition authority. Headline credits the claim to Gucci's own figures; no quotes from the meeting reused. Customers affected stated in caption. Banned-phrase scan clean."
+  }
+ ]
+}
