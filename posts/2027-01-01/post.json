@@ -1,0 +1,224 @@
+{
+ "date_label": "Friday 1 January",
+ "stories": [
+  {
+   "label": "PRIVACY",
+   "headline": "Hackers accessed Plaud recordings. Sorry gift: more Plaud.",
+   "body": "AI note-taker maker Plaud says someone accessed certain recordings, transcriptions and AI summaries from a subset of customer workspaces in its AWS cloud storage. It spotted the activity on Dec 15 and confirmed affected files on Dec 31. It has found no misuse so far, and users can't yet see which files. Affected customers get 90 days of membership free.",
+   "reel_line": "Per 9to5Mac: someone accessed some Plaud users' recordings and transcripts. Affected users get 90 free days.",
+   "signoff": "Recording your reaction is included for 90 days.",
+   "share_line": "Warn the coworker who records every meeting."
+  },
+  {
+   "label": "PHONES",
+   "headline": "Pixel 11 Pro 1TB: $1,449 at launch. $1,799 now.",
+   "body": "Google has raised US prices on several Pixel 11 models about four months after the August launch. The Pixel 11 Pro 1TB went from $1,449 to $1,799 and the Pro Fold 1TB from $2,249 to $2,599; the base Pixel 11 stays $899. Google's store gives no reason. Reports point to rising memory costs.",
+   "reel_line": "Per Eastern Herald: Google raised US Pixel 11 prices by up to $350; the Pro 1TB went from $1,449 to $1,799.",
+   "signoff": "Waiting for a sale now costs extra.",
+   "share_line": "Get this to the friend waiting for a Pixel sale."
+  },
+  {
+   "label": "DATA",
+   "headline": "Basecamp maker exposed 37,707 accounts that never paid it.",
+   "body": "An outsider used a production billing key that 37signals had left in a public code repository to read 75,868 accounts on Dec 30: names, emails and plans, plus partial card and invoice details for some. No passwords or full card numbers. 43,668 accounts were already closed; 37,707 of those had never paid. Most closed-account records are due for deletion by Jan 15.",
+   "reel_line": "Per 37signals: a billing key left in public code exposed 75,868 accounts, 37,707 of which never paid.",
+   "signoff": "Deletion is scheduled for 15 January. The breach wasn't.",
+   "share_line": "Drop this on the friend with 40 free trials."
+  }
+ ],
+ "captions": {
+  "reel_1": "Hackers accessed Plaud recordings. Sorry gift: more Plaud. (satire)\n\nPer 9to5Mac (1 Jan): AI note-taker maker Plaud says it found unauthorized activity in part of its AWS cloud storage on Dec 15, and on Dec 31 confirmed that certain recordings, transcriptions and AI summaries from a subset of customer workspaces were accessed. Plaud says it has no evidence of misuse so far, shut down the access and notified law enforcement. Affected customers can't yet see which files were involved; Plaud says that detail is coming in its app. Affected customers get 90 days of membership at no cost.\n\nWarn the coworker who records every meeting.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #Privacy #DataBreach #AI",
+  "reel_2": "Pixel 11 Pro 1TB: $1,449 at launch. $1,799 now. (satire)\n\nPer Eastern Herald and Gizmochina (1 Jan): Google has raised US Google Store prices on several Pixel 11 models about four months after launch. The Pixel 11 Pro 1TB went from $1,449 to $1,799, the Pro 256GB from $1,099 to $1,199 and the Pro Fold 1TB from $2,249 to $2,599. The base Pixel 11 stays at $899. The store listings give no reason; reports point to rising memory costs. Prices also rose in the UK, Germany and Japan.\n\nGet this to the friend waiting for a Pixel sale.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #Pixel11 #Google #Android",
+  "trial": "Basecamp maker exposed 37,707 accounts that never paid it. (satire)\n\nPer 37signals' own post-mortem (1 Jan): an outsider used a production billing key that had been left in a public code repository to read 75,868 customer accounts (73,201 people) on Dec 30. Names, emails and plans were read for every account, and for some, invoice details, billing addresses and card brand, last four digits and expiry. No passwords, full card numbers or product data were read. 43,668 of the accounts were already closed, and 37,707 of those had never paid. About 10,700 owners can't be reached. Most closed-account billing records are due for deletion by Jan 15.\n\nDrop this on the friend with 40 free trials.\n\nFollow @the.daily.shrug for one shrug a day.\n\n#TheDailyShrug #Satire #Basecamp #DataBreach #Privacy"
+ },
+ "candidates": [
+  {
+   "story": "Plaud AI recorder breach: recordings, transcripts, summaries accessed; 90 free days for affected users (9to5Mac, Engadget, 1 Jan)",
+   "headline": "Hackers accessed Plaud recordings. Sorry gift: more Plaud.",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 5,
+   "total": 13,
+   "pick": "reel_1"
+  },
+  {
+   "story": "Plaud AI recorder breach: recordings, transcripts, summaries accessed; 90 free days for affected users (9to5Mac, Engadget, 1 Jan)",
+   "headline": "AI recorder's recordings accessed. Apology: 90 days of Pro.",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 3,
+   "total": 11
+  },
+  {
+   "story": "Plaud AI recorder breach: recordings, transcripts, summaries accessed; 90 free days for affected users (9to5Mac, Engadget, 1 Jan)",
+   "headline": "Plaud spotted it Dec 15. Customers got a coupon Dec 31.",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 3,
+   "total": 9
+  },
+  {
+   "story": "Google raises US Pixel 11 prices up to $350, four months after launch (Eastern Herald, Gizmochina, 1 Jan)",
+   "headline": "Pixel 11 Pro 1TB: $1,449 at launch. $1,799 now.",
+   "first_frame": 5,
+   "send": 4,
+   "adds": 3,
+   "total": 12,
+   "pick": "reel_2"
+  },
+  {
+   "story": "Google raises US Pixel 11 prices up to $350, four months after launch (Eastern Herald, Gizmochina, 1 Jan)",
+   "headline": "Google added up to $350 to phones it launched in August.",
+   "first_frame": 5,
+   "send": 4,
+   "adds": 2,
+   "total": 11
+  },
+  {
+   "story": "Google raises US Pixel 11 prices up to $350, four months after launch (Eastern Herald, Gizmochina, 1 Jan)",
+   "headline": "Pixel 11 prices rose up to $350. Store explains nothing.",
+   "first_frame": 4,
+   "send": 3,
+   "adds": 3,
+   "total": 10
+  },
+  {
+   "story": "37signals billing key in public repo exposed 75,868 accounts, 37,707 never paid (37signals post-mortem, 1 Jan)",
+   "headline": "Basecamp maker exposed 37,707 accounts that never paid it.",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 3,
+   "total": 11,
+   "pick": "trial"
+  },
+  {
+   "story": "37signals billing key in public repo exposed 75,868 accounts, 37,707 never paid (37signals post-mortem, 1 Jan)",
+   "headline": "37,707 never paid 37signals. Their details leaked anyway.",
+   "first_frame": 3,
+   "send": 4,
+   "adds": 4,
+   "total": 11
+  },
+  {
+   "story": "37signals billing key in public repo exposed 75,868 accounts, 37,707 never paid (37signals post-mortem, 1 Jan)",
+   "headline": "A key marked 'development-only' exposed 75,868 accounts.",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 4,
+   "total": 10
+  },
+  {
+   "story": "Google doubles Gemini Flash API prices from 1 Jan (AI Weekly, 31 Dec-1 Jan)",
+   "headline": "Google's Gemini Flash now costs double. Same model.",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 3,
+   "total": 9
+  },
+  {
+   "story": "Google doubles Gemini Flash API prices from 1 Jan (AI Weekly, 31 Dec-1 Jan)",
+   "headline": "Gemini Flash API: $0.75 yesterday, $1.50 today.",
+   "first_frame": 3,
+   "send": 2,
+   "adds": 3,
+   "total": 8
+  },
+  {
+   "story": "Google doubles Gemini Flash API prices from 1 Jan (AI Weekly, 31 Dec-1 Jan)",
+   "headline": "Gemini Flash's fastest feature: the price change.",
+   "first_frame": 2,
+   "send": 2,
+   "adds": 3,
+   "total": 7
+  },
+  {
+   "story": "Travis CI hosted platform shuts down after 30 June 2027 (HN/Tech Bytes, 1 Jan)",
+   "headline": "Travis CI gives developers six months to leave Travis CI.",
+   "first_frame": 2,
+   "send": 3,
+   "adds": 3,
+   "total": 8
+  },
+  {
+   "story": "Travis CI hosted platform shuts down after 30 June 2027 (HN/Tech Bytes, 1 Jan)",
+   "headline": "Travis CI's last build is scheduled for June 30.",
+   "first_frame": 3,
+   "send": 2,
+   "adds": 2,
+   "total": 7
+  },
+  {
+   "story": "Travis CI hosted platform shuts down after 30 June 2027 (HN/Tech Bytes, 1 Jan)",
+   "headline": "Travis CI is discontinuing. Builds pass until June.",
+   "first_frame": 2,
+   "send": 2,
+   "adds": 2,
+   "total": 6
+  },
+  {
+   "story": "Verizon raises older plans $1-$5 a line in January (TheStreet, 1 Jan; first reported 29 Dec) - dropped: older than 24 h, considered 30 Dec",
+   "headline": "Verizon's thanks for keeping an old plan: up to $5 a line.",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 4,
+   "total": 12
+  },
+  {
+   "story": "Verizon raises older plans $1-$5 a line in January (TheStreet, 1 Jan; first reported 29 Dec) - dropped: older than 24 h, considered 30 Dec",
+   "headline": "Kept your old Verizon plan? It costs more now.",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 3,
+   "total": 11
+  },
+  {
+   "story": "Verizon raises older plans $1-$5 a line in January (TheStreet, 1 Jan; first reported 29 Dec) - dropped: older than 24 h, considered 30 Dec",
+   "headline": "Verizon's oldest plans get its newest prices.",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 3,
+   "total": 9
+  },
+  {
+   "story": "ChatGPT errors on New Year's Eve while status page said fully operational (AI Affairs, 1 Jan) - dropped: outage already over",
+   "headline": "ChatGPT broke on New Year's Eve. Status page: all good.",
+   "first_frame": 4,
+   "send": 4,
+   "adds": 3,
+   "total": 11
+  },
+  {
+   "story": "ChatGPT errors on New Year's Eve while status page said fully operational (AI Affairs, 1 Jan) - dropped: outage already over",
+   "headline": "84% of New Year's Eve errors were ChatGPT. Status: fine.",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 3,
+   "total": 9
+  },
+  {
+   "story": "ChatGPT errors on New Year's Eve while status page said fully operational (AI Affairs, 1 Jan) - dropped: outage already over",
+   "headline": "ChatGPT's status page had a calm New Year's Eve.",
+   "first_frame": 3,
+   "send": 3,
+   "adds": 3,
+   "total": 9
+  }
+ ],
+ "checks": [
+  {
+   "story": "Plaud breach (9to5Mac, 1 Jan)",
+   "passed": true,
+   "notes": "Rechecked against 9to5Mac: unauthorized activity in part of Plaud's AWS storage found Dec 15; Dec 31 confirmed certain recordings, transcriptions and AI summaries from a subset of workspaces accessed; access shut down, law enforcement notified; no evidence of misuse; users cannot yet see which files; affected customers get 90 days of membership at no cost. Plaud named as responsible. Affected users stated in body and caption. No borrowed joke or quote. Banned-phrase scan clean. Headline is visibly a joke."
+  },
+  {
+   "story": "Pixel 11 US price rise (Eastern Herald, Gizmochina, 1 Jan)",
+   "passed": true,
+   "notes": "Rechecked: Pro 1TB $1,449 -> $1,799 (Eastern Herald; +$350 also in Tech Bytes table); Pro 256GB $1,099 -> $1,199 and base Pixel 11 $899 unchanged (Gizmochina, Eastern Herald); Fold 1TB $2,249 -> $2,599; launched August 2026; store gives no reason; memory costs cited as likely cause, not stated as fact. Google named as responsible. Banned-phrase scan clean."
+  },
+  {
+   "story": "37signals billing key exposure (37signals post-mortem, 1 Jan)",
+   "passed": true,
+   "notes": "Rechecked against the post-mortem: 75,868 accounts (73,201 people) read Dec 30 via production billing key left in a public repo; data read and not read as stated; 43,668 closed, 37,707 of those never paid; about 10,700 owners unreachable; most closed-account billing records to be deleted by Jan 15 (deletion sentence qualified with 'most' on recheck). 37signals named as responsible, matching its own wording. Banned-phrase scan clean."
+  }
+ ]
+}
